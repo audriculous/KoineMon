@@ -1,5 +1,5 @@
 /* keeps the whole game on the device, so it plays with no internet. Written by build-github.py */
-const V = 'kgame-b0c87353ddc8', FONTS = 'kfonts', FILES = ["icon.png", "manifest.webmanifest", "touch.png"];
+const V = 'kgame-50c0215f1266', FONTS = 'kfonts', FILES = ["icon.png", "manifest.webmanifest", "touch.png"];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(['./', ...FILES].map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('kgame-') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
