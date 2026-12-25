@@ -437,6 +437,10 @@ button.lvl{position:relative;padding:0;display:block;width:50px;height:50px;marg
 .rule{background:var(--soft);padding:12px;display:grid;gap:4px;align-content:start;box-shadow:inset 0 3px 0 #ffc24a}.wmed{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.wmed>div{display:grid;justify-items:center;gap:3px;background:var(--soft);padding:12px 6px;text-align:center;opacity:.6}.wmed>.on{opacity:1}.wmed i{width:26px;height:26px;background:#b0682a;box-shadow:inset 3px 3px 0 #eaa860,0 0 0 3px var(--k)}.wmed .m1{background:#a0a8c0;box-shadow:inset 3px 3px 0 #f0f4ff,0 0 0 3px var(--k)}.wmed .m2{background:#f2b01e;box-shadow:inset 3px 3px 0 #fff0a0,0 0 0 3px var(--k)}
 .wgrid{display:grid;grid-template-columns:repeat(10,18px);gap:4px;justify-content:start}.wgrid i{width:18px;height:18px;background:#2c2136}.wgrid .y{background:#2f9e63}.wgrid .n{background:#d13d1b}.wfr{display:grid;gap:6px;padding:0;margin:0;list-style:none;counter-reset:a}.wfr li{display:flex;justify-content:space-between;background:var(--soft);padding:10px 12px}.wfr .me_{box-shadow:inset 4px 0 0 #ffc24a}
 /* </weekly> */
+/* <stories> */
+.tale{position:relative;z-index:0;overflow:hidden;height:210px;display:grid;place-items:end center;box-shadow:inset 0 0 0 3px var(--r)}.tale .hback{position:absolute;inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);z-index:-1}.tale>div{position:relative;width:150px;margin-bottom:8px}.tale svg{width:100%;display:block}.tsay{line-height:1.6}
+.tchs{display:grid;gap:8px;width:100%}.tchs button{width:100%}.tchs button{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:center;text-align:left;padding:10px 12px;background:var(--soft)}.tchs i{font-style:normal;width:26px;height:26px;display:grid;place-items:center;background:#120c17}.tchs .dn i{background:#2f9e63}.tchs .nw{box-shadow:0 0 0 3px #6fb7ff}.tchs span{display:grid;gap:2px}.tchs button:disabled{opacity:.55}
+/* </stories> */
 /* <paths3> */
 .jbar{display:flex;justify-content:space-between;align-items:center;background:#120c17;padding:8px 12px}.jbar b{display:flex;align-items:center;gap:6px}.jbar b svg{width:26px;height:26px}.jfr{display:flex;flex-wrap:wrap;gap:6px}.jfr span{background:#1f4a34;padding:3px 8px;font-size:var(--f0)}
 .jmap{position:relative;max-width:460px;width:100%;margin:6px auto;background:#120c17;box-shadow:inset 0 0 0 3px var(--line)}.jmap>svg{position:absolute;inset:0;width:100%;height:100%}.jmap line{stroke:#4e3f5c;stroke-width:3px;stroke-dasharray:6 6;vector-effect:non-scaling-stroke}.jmap line.on{stroke:#ffc24a}.jmap line.was{stroke:#2c2136}
@@ -8436,6 +8440,729 @@ Object.assign(PVOC, Object.fromEntries(Object.entries({
   'col1': `ὅς~who, which|ῥύομαι~rescue, deliver|ἐγώ~I|ἐκ~out of|ἐξουσία~authority|σκότος~darkness|καί~and, also|μεθίστημι~to move, transfer|εἰς~into|βασιλεία~kingdom, reign|υἱός~son|ἀγάπη~love (noun)|αὐτός~he, she, it (same)|ἐν~in, among|ἔχω~have, hold|ἀπολύτρωσις~redemption|ἄφεσις~forgiveness, release|ἁμαρτία~sin|εἰμί~be, exist|εἰκών~image, likeness|θεός~God, god|ἀόρατος~invisible|πρωτότοκος~firstborn|πᾶς~all, every|κτίσις~creation, created thing|ὅτι~because, that|κτίζω~create|οὐρανός~heaven, sky|ἐπί~on, upon|γῆ~earth, land|ὁρατός~visible|εἴτε~whether, or|θρόνος~throne|κυριότης~lordship, dominion|ἀρχή~beginning|διά~through (gen.), because of (acc.)|πρό~before|συνίστημι~commend, stand with|κεφαλή~head|σῶμα~body|ἐκκλησία~church, assembly|νεκρός~dead|ἵνα~in order that|γίνομαι~become, happen|πρωτεύω~to be first|εὐδοκέω~be well pleased, delight|πλήρωμα~fullness|κατοικέω~dwell, settle|ἀποκαταλλάσσω~to reconcile|εἰρηνοποιέω~to make peace|αἷμα~blood|σταυρός~cross`,
   'ac27': `ὑποπνέω~to blow gently|δέ~but, now|νότος~south wind|δοκέω~think, seem|πρόθεσις~purpose, setting forth|κρατέω~seize, hold|αἴρω~lift, take away|ἆσσον~nearer|παραλέγω~to sail along|Κρήτη~Crete|μετά~with (gen.), after (acc.)|οὐ~not|πολύς~much, many|βάλλω~throw, put|κατά~according to, against|αὐτός~he, she, it (same)|ἄνεμος~wind|τυφωνικός~like a whirlwind|καλέω~call, invite|Εὐρακύλων~the northeaster|συναρπάζω~to seize|πλοῖον~boat|καί~and, also|μή~not (outside statements)|δύναμαι~be able|ἀντοφθαλμέω~to face into|ἐπιδίδωμι~to give over, hand to|φέρω~bring, carry|νησίον~small island|τις~someone, something|ὑποτρέχω~to sail in the shelter of|Καῦδα~Cauda|ἰσχύω~be strong, be able|μόλις~hardly|περικρατής~in control of|γίνομαι~become, happen|σκάφη~ship’s boat|ὅς~who, which|βοήθεια~help|χράομαι~make use of|ὑποζώννυμι~to brace underneath|φοβέομαι~be afraid|τέ~both, and also|εἰς~into|σύρτις~the Syrtis sandbanks|ἐκπίπτω~fall off, run aground|χαλάω~to lower|σκεῦος~vessel, object|οὕτως~in this way, thus|σφοδρῶς~violently|χειμάζω~to be battered by a storm|ἐγώ~I|ἑξῆς~next, next day|ἐκβολή~throwing overboard|ποιέω~do, make|τρίτος~third|αὐτόχειρ~with one’s own hands|σκευή~gear|ῥίπτω~to throw|μήτε~neither, nor (non-indicative)|ἥλιος~sun|ἄστρον~star|ἐπιφαίνω~to appear|ἐπί~on, upon|πλείων~more, greater in number|ἡμέρα~day|χειμών~storm, winter|ὀλίγος~few, little|ἐπίκειμαι~to lie on, press on|λοιπός~remaining|περιαιρέω~to take away|ἐλπίς~hope|πᾶς~all, every|σῴζω~save, rescue`,
   're20': `καί~and, also|ὁράω~perceive, see|θρόνος~throne|μέγας~great, large|λευκός~white|κάθημαι~sit|ἐπί~on, upon|αὐτός~he, she, it (same)|ὅς~who, which|ἀπό~away from|πρόσωπον~face|φεύγω~flee, escape|γῆ~earth, land|οὐρανός~heaven, sky|τόπος~place|οὐ~not|εὑρίσκω~find|νεκρός~dead|μικρός~small, little|ἵστημι~stand, set|ἐνώπιον~in front of|βιβλίον~scroll, book|ἀνοίγω~open|ἄλλος~another, other|εἰμί~be, exist|ζωή~life|κρίνω~judge, decide|ἐκ~out of|γράφω~write|ἐν~in, among|κατά~according to, against|ἔργον~work, deed|δίδωμι~give|θάλασσα~sea, lake|θάνατος~death|ᾅδης~Hades, the grave|ἕκαστος~each one|βάλλω~throw, put|εἰς~into|λίμνη~lake|πῦρ~fire|οὗτος~this|δεύτερος~second|εἰ~if|τις~someone, something|βίβλος~book, sacred scroll` }).map(([k, v]) => [k, v.split('|').map(x => x.split('~'))])));
+</script><script>// Three chapters for each hero, each built on a verse. [verse, title, what the hero says, one thing to see in the Greek]
+const TALES = {
+"fisher": [
+[
+"Mark 1:16",
+"Two men and a net",
+"I was mending when he walked past. We throw the net in a circle, my brother and I, and haul it in, and throw it again. Nobody stops to watch fishermen. He stopped.",
+"ἦσαν is imperfect: that’s simply what they were, day after day. ἁλιεῖς has ἅλς, “salt, sea”, inside it."
+],
+[
+"Luke 5:5",
+"All night for nothing",
+"We’d washed the nets already. All night out there and not one fish, and now a carpenter wanted us to try again, in daylight. Simon was tired enough to be honest with him.",
+"κοπιάσαντες, “having worked hard”, is an aorist participle. It explains the main verb: after all that work, οὐδὲν ἐλάβομεν."
+],
+[
+"John 21:6",
+"The right side",
+"Another empty night, and someone shouting from the beach that we should try the other side. It’s the same water. We were too tired to argue, so over it went.",
+"Βάλετε is an aorist command, and ἔβαλον is the same verb once they do it. ἴσχυον is imperfect: they kept trying, and couldn’t."
+]
+],
+"shepherd": [
+[
+"Luke 2:8",
+"The night watch",
+"You take turns. One sleeps, one listens. Sheep make a small sound all night, and you only wake when it stops. That night I was awake, and so was everyone else before long.",
+"φυλάσσοντες φυλακάς: “guarding guard-duties”. Greek likes to give a verb an object from its own root."
+],
+[
+"Luke 15:4",
+"Ninety-nine",
+"People ask if I’d really leave the rest. Of course. The ninety-nine have each other. The one that’s missing has nobody, and it’s getting dark.",
+"ἕν is the neuter of εἷς, “one”, because πρόβατον is neuter. ἀπολωλός is a perfect participle: lost, and still lost."
+],
+[
+"John 10:11",
+"What it costs",
+"A hired man runs when he sees the wolf, and I can’t blame him, since they aren’t his. I know every one of mine by its face. I have thought about what I would do. I think I know.",
+"ὁ ποιμὴν ὁ καλός: the article comes twice, so the adjective carries weight. The shepherd, the good one."
+]
+],
+"soldier": [
+[
+"Matthew 8:9",
+"Go, and he goes",
+"There’s nothing hard about it. Someone says go, and I go. My officer once explained faith to a stranger that way, and the stranger turned round to stare at him.",
+"Πορεύθητι, πορεύεται. Ἔρχου, ἔρχεται. Command, then fact. The present tense says this is how it always works."
+],
+[
+"Mark 15:39",
+"Facing him",
+"I’ve stood at a good many of these. You learn to look at the wall. The officer stood right in front, though, and he was watching when it ended.",
+"υἱὸς θεοῦ stands before its verb with no article. Word order puts the weight there: that is what this man was."
+],
+[
+"Acts 12:6",
+"Two chains",
+"One prisoner, four of us, two chains, and a trial in the morning. He slept like a child. I was the one who couldn’t sleep, and even so I never saw him leave.",
+"ἦν κοιμώμενος: imperfect of εἰμί with a present participle. “He was sleeping”, right through the middle of it."
+]
+],
+"herald": [
+[
+"1 Timothy 2:7",
+"Put here to say it",
+"Nobody asks a herald’s opinion. The king gives me the words, I stand on the step, and I say them loudly. The skill is in adding nothing.",
+"ἐτέθην is aorist passive of τίθημι: “I was put”. He didn’t give himself the job."
+],
+[
+"Matthew 10:27",
+"From the roof",
+"A flat roof is the best place in town. The whole street hears you, whether it wants to or not. What I was told quietly last night, I’ll shout from up there today.",
+"εἴπατε and κηρύξατε are aorist commands. Both answer a relative clause: ὃ λέγω, “what I say”."
+],
+[
+"Romans 10:14",
+"Four questions",
+"Take me out of it and the whole chain falls down. They can’t call if they don’t believe, can’t believe if they haven’t heard, and can’t hear if nobody opens their mouth.",
+"πῶς, πῶς, πῶς. Each verb is a subjunctive, asking what could ever happen. χωρίς always takes a genitive."
+]
+],
+"harpist": [
+[
+"Revelation 14:2",
+"Like water, like thunder",
+"I’ve played for weddings and for the dead. Once, I heard something I couldn’t have played. It was loud as a river in flood, and still it was harps.",
+"κιθαρῳδῶν κιθαριζόντων ἐν ταῖς κιθάραις: harpists harping on harps. One root, three times."
+],
+[
+"1 Corinthians 14:7",
+"If the notes don’t differ",
+"My first teacher slapped my hand flat across the strings. “That,” she said, “is what you sound like.” If every note is the same, there isn’t a tune.",
+"ἐὰν … μὴ δῷ: “if it doesn’t give”, a subjunctive after ἐάν. γνωσθήσεται is future passive, “will be known”."
+],
+[
+"Revelation 15:2",
+"By the sea of glass",
+"They had been through the worst of it. You could tell by how quietly they stood. Then someone put harps in their hands, and nobody needed to be told what to do.",
+"τοὺς νικῶντας, “the ones winning”, is a present participle used as a noun. ἑστῶτας is a perfect: standing there."
+]
+],
+"reaper": [
+[
+"Matthew 13:30",
+"Let them grow",
+"I wanted to pull the weeds in spring. He said no: at that age they look just like wheat, and I’d have the wrong thing in my hand. So I sharpen my sickle, and I wait.",
+"ἄφετε is an aorist command: “let”. ἐρῶ is the odd future of λέγω. They don’t look related at all."
+],
+[
+"John 4:35",
+"Look up",
+"“Four months yet,” we always say. It’s a good excuse to sit down. Then someone tells you to look up, and the field is already white.",
+"ἐπάρατε and θεάσασθε: two aorist commands, one active, one middle. Lift your eyes, and look."
+],
+[
+"Matthew 9:37",
+"Too few of us",
+"There has never once been a harvest with enough hands. You start before the sun, you finish after it, and you leave some standing. I’d give a lot to see one more sickle in the row.",
+"There’s no verb. ὁ μὲν θερισμὸς πολύς, οἱ δὲ ἐργάται ὀλίγοι: μέν and δέ do all the balancing."
+]
+],
+"spy": [
+[
+"Hebrews 11:31",
+"The house on the wall",
+"The soldiers were already on the stairs when she pushed us up onto the roof. She owed us nothing. We were there to measure her city for its fall, and she knew it.",
+"δεξαμένη is an aorist middle participle, feminine because Rahab is: “having welcomed”."
+],
+[
+"James 2:25",
+"By another road",
+"A rope out of a window, and three days in the hills. She sent the king’s men one way and us the other. We remembered her name, and so did everybody after us.",
+"ἑτέρᾳ ὁδῷ is a dative with no preposition: “by a different road”. οὐκ expects the answer yes."
+],
+[
+"Luke 20:20",
+"Pretending",
+"It isn’t all rooftops. Some of the work is only smiling and asking questions. They paid us to look honest, and to catch a man in his own words. He was better at words than we were.",
+"ὑποκρινομένους, “play-acting”, gives us hypocrite. ἵνα ἐπιλάβωνται: “so that they might catch hold of”."
+]
+],
+"builder": [
+[
+"1 Corinthians 3:10",
+"The part nobody sees",
+"Everybody admires a roof. Nobody has ever thanked me for a foundation. But I sleep well, because I know what’s under there, and the next man had better be careful what he puts on it.",
+"ἔθηκα is an aorist of τίθημι with κ where you’d expect σ. βλεπέτω is a command to a third person: “let each one watch”."
+],
+[
+"Matthew 7:24",
+"Down to the rock",
+"Digging to rock takes a month and makes no difference at all until the first bad winter. You can’t explain that to a man in a hurry. You can only wait with him for the rain.",
+"ὁμοιωθήσεται is future passive: “will be compared”. The dative ἀνδρί says to whom."
+],
+[
+"Ephesians 2:20",
+"The cornerstone",
+"You set one stone first, and you take a day over it. Every line in the building is measured from that corner. Get it right, and a hundred years later the walls are still telling the truth.",
+"ἐποικοδομηθέντες is an aorist passive participle: they were built, and someone else did the building."
+]
+],
+"magus": [
+[
+"Matthew 2:1",
+"From the east",
+"We had counted stars all our lives. One night there was one we hadn’t counted. My wife asked how long I’d be gone. I told her I didn’t know, and she packed for two years.",
+"Τοῦ Ἰησοῦ γεννηθέντος is a genitive absolute: “when Jesus had been born”. It sets the scene and steps aside."
+],
+[
+"Matthew 2:9",
+"Where it stood",
+"The king was very polite. None of us liked him. When we came out it was dark, and there it was, over the south road, as if it had been waiting for us to finish.",
+"προῆγεν is imperfect: it kept going ahead of them. ἐστάθη is aorist: then it stopped."
+],
+[
+"Matthew 2:11",
+"We opened our boxes",
+"I had practised a speech for a palace. It was a small house, and a child, and his mother looking at three strangers on her floor. I forgot the speech. I opened the box.",
+"πεσόντες, ἀνοίξαντες: aorist participles lead up to the main verbs. Having fallen, they worshipped. Having opened, they offered."
+]
+],
+"queen": [
+[
+"Matthew 12:42",
+"From the ends of the earth",
+"They told me at home that a king had answers. I had questions nobody would discuss with me, so I loaded the camels. It’s a very long road. I would do it again.",
+"ἀκοῦσαι is an aorist infinitive of purpose: she came “to hear”. No word for “in order to” is needed."
+],
+[
+"Luke 11:31",
+"Something greater",
+"I brought gold, spices, and every riddle I knew. He answered them all, and I had no breath left. Later I was told that someone greater had stood in that same city, and that people had shrugged.",
+"πλεῖον is neuter: “something more”, not “someone”. Σολομῶνος is the genitive of comparison: “than Solomon”."
+],
+[
+"Acts 8:27",
+"A treasurer comes home",
+"My name passes from queen to queen here, and so does the treasury. One of my officials went north to worship. He came home reading aloud and wouldn’t stop smiling, and I sent for the scroll.",
+"προσκυνήσων is a rare thing: a future participle, for purpose. He’d gone “to worship”."
+]
+],
+"sower": [
+[
+"Mark 4:3",
+"Out with the bag",
+"Start at the top of the field, one hand in the bag, and throw. You don’t aim. My neighbour thinks I waste seed. I think he’s never watched where things come up.",
+"ὁ σπείρων σπεῖραι: “the one sowing, to sow”. Participle as a noun, then an infinitive for why he went."
+],
+[
+"Mark 4:8",
+"Thirty, sixty, a hundred",
+"Birds had some. The path had some, and the thorns. I try not to count that. Then you find a corner where every seed has turned into a hundred, and you just stand there.",
+"ἐδίδου and ἔφερεν are imperfect: it kept giving, kept bearing. ἔπεσεν, the falling, was over in a moment."
+],
+[
+"2 Corinthians 9:6",
+"An open hand",
+"In a bad year you want to hold some back. My mother never did. She said a tight hand drops as much as an open one, only all in the same place.",
+"φειδομένως φειδομένως: the word is said twice in a row, once for the sowing and once for the reaping."
+]
+],
+"tentmaker": [
+[
+"Acts 18:3",
+"The same trade",
+"He turned up with a needle case and good hands. We gave him a bench. He worked all morning, talked all afternoon, and by the end of the week half the street was sitting on our canvas.",
+"διὰ τὸ ὁμότεχνον εἶναι: διά, an article and an infinitive make “because of being”. You’ll meet this everywhere."
+],
+[
+"2 Corinthians 5:1",
+"When the tent comes down",
+"I know tents. The cloth goes at the folds first, then the ropes. You can patch for years. Nobody cries when it finally comes down, provided they have a house to go to.",
+"ἐὰν … καταλυθῇ: an aorist passive subjunctive, “if it should be taken down”. ἔχομεν is present: we have it already."
+],
+[
+"1 Thessalonians 2:9",
+"Night and day",
+"My eyes went before my fingers did. We sewed by lamplight, so that nobody could ever say we came for the money. It’s the thing I’m proudest of, and nobody noticed it but them.",
+"νυκτὸς καὶ ἡμέρας are genitives of time: not how long, but when. By night and by day."
+]
+],
+"potter": [
+[
+"Romans 9:21",
+"The same lump",
+"This one is for a rich man’s table. This one is for the slops. Same clay, same morning, same hands. The pot has never once asked me about it.",
+"ὃ μέν … ὃ δέ: “the one … the other”. The question has οὐκ in it, so the answer it wants is yes, he does."
+],
+[
+"2 Corinthians 4:7",
+"Cheap jars",
+"My cheapest jars are the ones people hide money in. No thief looks twice at them. I like that. The plainer the jar, the surer you are that what shines came from inside.",
+"ἵνα … ᾖ: ᾖ is the subjunctive of εἰμί, one letter with a line under it, a breathing and an accent. It’s easy to miss."
+],
+[
+"Matthew 27:7",
+"The field I sold",
+"It was worked-out ground, all holes and broken bits. The priests paid in silver and wouldn’t meet my eye. I asked what it was for. “Strangers,” they said, and counted the coins out twice.",
+"ἐξ αὐτῶν is “out of them”: the silver coins. ἠγόρασαν comes from ἀγορά, the market."
+]
+],
+"vine": [
+[
+"Luke 13:7",
+"Three years",
+"He owns the place, so he comes for the figs. Three summers now, and three times he’s gone home with nothing. I’ve looked at that tree more than he has. I don’t think it’s dead.",
+"ἔρχομαι is present, though it covers three years: “I’ve been coming”. Greek uses a present for what isn’t over."
+],
+[
+"Luke 13:8",
+"One more year",
+"So I heard myself say it: leave it one more year. I’d dig round it. I’d carry the muck myself. He looked at me the way you’d look at anyone arguing for a tree.",
+"ἄφες is the aorist command of ἀφίημι: “leave it”. The same word is “forgive” in the Lord’s Prayer."
+],
+[
+"John 15:5",
+"What the branch knows",
+"Cut a branch and it stays green for a day. It looks no different. By the second morning, you can tell. There isn’t a thing it can do on its own, and it never knew.",
+"κἀγώ is καί and ἐγώ run together. χωρίς takes a genitive: ἐμοῦ, “without me”."
+]
+],
+"doorkeeper": [
+[
+"Mark 13:34",
+"Stay awake",
+"Everyone got a job when he left. The cook has the kitchen, and the steward has the keys. I got the door, and one word. He didn’t say which night he’d be back.",
+"ἵνα γρηγορῇ: after a verb of commanding, ἵνα gives the content of the command. “To stay awake.”"
+],
+[
+"John 10:3",
+"They know the voice",
+"Five flocks share this fold. At dawn, five shepherds come. I open the gate and one of them calls, and only his come out. The rest don’t even lift their heads.",
+"ἀκούει with a genitive, τῆς φωνῆς, is hearing a sound. Neuter plural πρόβατα takes a singular verb."
+],
+[
+"Acts 12:13",
+"Someone knocking",
+"I wasn’t on that night. A girl called Rhoda had the door. She knew his voice at once, and she was so happy that she ran back in and left him standing in the street.",
+"κρούσαντος αὐτοῦ is a genitive absolute: “when he knocked”. He isn’t the subject of the main verb. She is."
+]
+],
+"widow": [
+[
+"Luke 21:2",
+"Two small coins",
+"The rich ones let it ring. You can hear a big gift all over the court. Mine made no sound at all. I had two, and I thought about keeping one.",
+"βάλλουσαν is a feminine participle after εἶδεν: “he saw her putting in”. Greek loves a participle after seeing."
+],
+[
+"Mark 12:44",
+"All of it",
+"It wasn’t brave. I’d like to say it was. I’d been given that day already, so I handed it back. I didn’t know that anybody was looking.",
+"βίος is life, and also what you live on. She put in ὅλον τὸν βίον αὐτῆς, and it means both."
+],
+[
+"Luke 18:3",
+"Back again",
+"People like me don’t get lawyers. What I’ve got is mornings. So I go in the morning, and I say the same thing. Then the next day I go again.",
+"ἤρχετο is imperfect: she kept coming. One little tense tells you the whole story."
+]
+],
+"merchant": [
+[
+"Matthew 13:45",
+"Looking",
+"I’ve seen ten thousand pearls. You hold it up to the light and turn it once. Most are pretty, and pretty is a living. I kept turning them over, and I couldn’t have told you what I was looking for.",
+"ζητοῦντι is a dative participle, because it goes with ἐμπόρῳ: a merchant, the one who’s looking."
+],
+[
+"Matthew 13:46",
+"The one",
+"I put it down again. I walked round the block. Then I went home and sold the house, the stock, the donkey and the good coat. My friends came to see if I was ill. I’ve never been better.",
+"πέπρακεν is perfect, dropped among aorists: he has sold it all, and that’s that. ἠγόρασεν: then he bought."
+],
+[
+"Revelation 18:11",
+"Nobody buying",
+"I’ve stood in a harbour when the great city stopped buying. Grown men sat on their bales and cried, and I knew most of them. I put my hand in my pocket, and I still had my pearl.",
+"κλαίουσιν and πενθοῦσιν are present: you’re made to watch it happen. οὐδείς … οὐκέτι: the negatives pile up."
+]
+],
+"sailor": [
+[
+"Acts 27:27",
+"The fourteenth night",
+"No sun or stars for two weeks. About midnight, one of us lifted his head. You can’t explain it to a passenger. The sound changes. There was land out there in the dark, and that isn’t good news.",
+"ὑπενόουν is imperfect: they began to suspect. προσάγειν χώραν: to a sailor, it’s the land that comes nearer."
+],
+[
+"Acts 27:29",
+"Four anchors",
+"You throw out all you have, off the back, so she doesn’t swing. Four anchors. After that there’s no more sailing to be done. We did what sailors do then, and it wasn’t swearing.",
+"ηὔχοντο ἡμέραν γενέσθαι: they prayed for day to come. ηὔχοντο is imperfect, and it was a long night."
+],
+[
+"James 3:4",
+"The small thing at the back",
+"People look at the sails. Sails are only noise. The thing that decides where you sleep tomorrow is a bit of wood at the back, about as long as a man, and whoever is holding it.",
+"ἐλαχίστου is a superlative: “very small”. μετάγεται is passive, and ὑπό tells you what does the steering."
+]
+],
+"taxman": [
+[
+"Luke 18:13",
+"A long way off",
+"I stood at the back. I know what I am, and so did everyone else in the room. I had some words ready and I couldn’t find them. So I said the only thing that was left.",
+"τῷ ἁμαρτωλῷ has the article: not “a sinner” but “the sinner”, as if there were only one."
+],
+[
+"Luke 19:2",
+"A short man up a tree",
+"My boss in Jericho had a fine house and nobody to eat with. One day he climbed a tree in his best clothes, in front of the whole town. I’d never seen him do an undignified thing in his life.",
+"καὶ αὐτός … καὶ αὐτός: “and he was … and he was”. Luke gives you two facts and lets you add them up."
+],
+[
+"Luke 19:8",
+"Four times over",
+"Half to the poor, he said, standing up at his own table. And if he’d cheated anyone, four times back. I did the sum in my head. I do it for a living. It came to everything.",
+"δίδωμι and ἀποδίδωμι are present. He isn’t promising it for some day. He’s doing it."
+]
+],
+"athlete": [
+[
+"1 Corinthians 9:24",
+"Run like that",
+"There are eight of us on the line and one crown. I’ve heard people say it’s about taking part. They’ve never been on the line. You run as if you mean to be the one.",
+"τρέχετε could be “you run” or “run!” The spelling is the same. οὕτως, “like this”, tells you it’s a command."
+],
+[
+"1 Corinthians 9:25",
+"A crown of leaves",
+"No wine for ten months, and no sweet things. Up before the birds. All for a ring of leaves that’s brown by the end of the week. I still have mine. It’s mostly stalks.",
+"ἐγκρατεύεται is “has self-control”. ἐγκράτεια, the noun, ends the list of fruits in Galatians 5."
+],
+[
+"2 Timothy 4:7",
+"Finished",
+"I met an old man once who’d never run a race. He talked like someone who had. He had chains on. He said three short things about his life, and I’ve wanted to be able to say them ever since.",
+"Three perfects in a row: ἠγώνισμαι, τετέλεκα, τετήρηκα. It’s done, and it stays done."
+]
+],
+"piper": [
+[
+"Matthew 9:23",
+"Paid by the hour",
+"They send for us before the body’s cold. Two flutes at least, even for the poor. It’s a job. I was playing the slow one when he walked in and told us all to go home. The girl was only asleep, he said.",
+"ἐλθών and ἰδών: two aorist participles in a row, and the main verb waits until the next verse."
+],
+[
+"Matthew 11:17",
+"The children in the market",
+"The little ones play at weddings, and nobody dances. They play at funerals, and nobody cries. You can’t please some people. They got the tunes from me, you know. They weren’t bad.",
+"Four verbs, all aorist: we played, you didn’t dance. We wailed, you didn’t mourn."
+],
+[
+"1 Corinthians 14:7",
+"A tune you can follow",
+"It’s only breath in a stick. What makes it a song is that this note isn’t that one. I think about that when people talk very fast about very high things.",
+"τὸ αὐλούμενον is a passive participle: “the thing being piped”. εἴτε … εἴτε is “whether … or”."
+]
+],
+"physician": [
+[
+"Colossians 4:14",
+"The beloved doctor",
+"One of us travelled with Paul. He was a careful man who wrote everything down: who was there, what day it was, what the weather did. I’ve always thought you could tell from his books that he’d been a doctor.",
+"ὁ ἰατρὸς ὁ ἀγαπητός: the second article again. The doctor, the beloved one."
+],
+[
+"Mark 2:17",
+"Who sends for me",
+"Healthy people cross the street when they see my bag. I don’t mind. I’m not for them. I go where it smells bad, and where nobody else will sit down.",
+"κακῶς ἔχοντες is “having badly”, the ordinary Greek for being ill. ἔχω with an adverb tells you how someone is."
+],
+[
+"Luke 4:23",
+"Heal yourself",
+"They always say it when I sneeze. It’s the oldest joke in the trade. I heard someone turn it on a man in his own home town, and he had seen it coming.",
+"Ἰατρέ is vocative. θεράπευσον is an aorist command, and σεαυτόν is reflexive: you, yourself."
+]
+],
+"scribe": [
+[
+"Matthew 13:52",
+"Old and new",
+"My storeroom would make you sneeze. My grandfather’s copies are on the left, and what I wrote this week is on the right. When someone asks me a question, I nearly always need both.",
+"καινὰ καὶ παλαιά: neuter plurals used as nouns. “New things and old things.”"
+],
+[
+"Mark 12:32",
+"A good answer",
+"We’d argued all day to trip him up. Then he answered one question so well that I forgot whose side I was on. “Well said,” I told him, in front of everyone. It went very quiet.",
+"οὐκ ἔστιν ἄλλος πλὴν αὐτοῦ: πλήν, “except”, takes a genitive. ἔστιν with that accent means “there is”."
+],
+[
+"Romans 16:22",
+"The hand that wrote it",
+"He walked up and down and talked. I wrote. It took days. Right at the end, he stopped for a moment, and I put myself in. It’s one line, and people have been reading my name ever since.",
+"ὁ γράψας: “the one who wrote”, an aorist participle used as a noun. ἐγώ is there because he’s pleased about it."
+]
+],
+"silver": [
+[
+"Acts 19:24",
+"Little temples",
+"People come to see the goddess, and they want to take something home. So I make them small ones, in silver, with a door that opens. I’m good at it. I have forty men to feed.",
+"οὐκ ὀλίγην ἐργασίαν is “not a little business”. Saying less than you mean is a favourite trick of Luke’s."
+],
+[
+"Acts 19:27",
+"Two hours of shouting",
+"He talked about our trade first, and the goddess second. I noticed that. By then everyone was running to the theatre. I shouted with the rest for two hours, and afterwards I couldn’t have told you why.",
+"κινδυνεύει, “is in danger”, takes infinitives: ἐλθεῖν, λογισθῆναι. The danger is of coming, of being counted."
+],
+[
+"1 Peter 1:18",
+"Not with silver",
+"It tarnishes. You’d think I would have known that better than anyone. I’ve spent my life rubbing the black off it. Then someone read me a letter about being bought back with something else.",
+"ἀργυρίῳ and χρυσίῳ are datives of means: “with silver, with gold”. ἐλυτρώθητε is the passive of ransoming."
+]
+],
+"dyer": [
+[
+"Acts 16:14",
+"By the river",
+"It takes more shells than you’d believe to make one good cloth, and your hands smell for a week. On the Sabbath I washed them and went down to the river, where we prayed. A stranger sat down and started to talk.",
+"ἤκουεν is imperfect: she was listening. διήνοιξεν is aorist: and then her heart was opened."
+],
+[
+"Acts 16:15",
+"Come and stay",
+"I sell to governors, and I know how to close a sale. They said no, they had somewhere to sleep. I said they’d hurt my feelings. They stayed at my house.",
+"κεκρίκατε is perfect: “if you have made up your minds about me”. μένετε is present: come in, and keep on staying."
+],
+[
+"Acts 16:40",
+"Back at my house",
+"They came straight from the prison with their backs in ribbons. Everyone was in my front room, frightened half to death. And it was those two who did the encouraging.",
+"Five verbs in one verse: two participles and three aorists. They went in, they encouraged, they left."
+]
+],
+"jailer": [
+[
+"Acts 16:27",
+"The doors were open",
+"An officer who loses his prisoners pays for them. I’d been asleep. The doors were open, every one, and it was black inside. I remember that the sword was very light.",
+"ἤμελλεν … ἀναιρεῖν: “was about to kill”. μέλλω with an infinitive is something just about to happen."
+],
+[
+"Acts 16:30",
+"What must I do",
+"He shouted out of the dark that they were all there. All of them. Nobody had run. I’d locked their feet in wood that afternoon. I asked them the only question I had.",
+"δεῖ, “it is necessary”, takes an accusative and an infinitive: με ποιεῖν. ἵνα σωθῶ is an aorist passive subjunctive."
+],
+[
+"Acts 16:33",
+"The same hour of the night",
+"I hadn’t washed a prisoner’s back in my life. It took a long time. My wife held the lamp. Then they washed us. And then we had something to eat, at two in the morning, all of us laughing.",
+"ἔλουσεν ἀπὸ τῶν πληγῶν: he washed them “from” their wounds. ἐβαπτίσθη is singular, though a whole family follows."
+]
+],
+"centurion": [
+[
+"Matthew 8:5",
+"I went myself",
+"I’ve sent men to their deaths with a nod. I could have sent one with a message. But the boy was in such pain, and I found I’d walked the whole way into town without my helmet.",
+"Εἰσελθόντος αὐτοῦ is a genitive absolute. προσῆλθεν takes a dative, αὐτῷ, for the person you come up to."
+],
+[
+"Matthew 8:13",
+"That same hour",
+"He said go, so I went. I know an order when I hear one. The boy was sitting up when I got home. I asked them what time it had happened. I already knew.",
+"γενηθήτω is a third-person command: “let it be done”. You know it from “Your will be done”."
+],
+[
+"Acts 27:43",
+"Swim for it",
+"The others wanted the prisoners dead before one could swim off. It’s standard practice. I looked at the one who’d told us all to eat something. I gave a different order.",
+"ἐκώλυσεν takes a genitive: he stopped them “from” their plan. τοὺς δυναμένους is “those who could”."
+]
+],
+"prophetess": [
+[
+"Luke 2:36",
+"Seven years",
+"I was married for seven years, and I remember all of them. That was a very long time ago. The young priests think I came with the building.",
+"ζήσασα is an aorist participle, feminine: “having lived”. ἔτη ἑπτά is accusative, for how long."
+],
+[
+"Luke 2:37",
+"Night and day",
+"I know which step is loose, and which boy is on duty by the way he yawns. You ask what I’ve been doing here for sixty years. I’ve been waiting. It’s hard work, if you do it properly.",
+"νύκτα καὶ ἡμέραν is accusative, for how long: all night, all day. The genitive, νυκτὸς καὶ ἡμέρας, would only say when."
+],
+[
+"Luke 2:38",
+"At that very hour",
+"There were a hundred babies that week. I came round the pillar at just that moment, and old Simeon was holding one, crying. Then I knew too. I told everyone I met. I’m eighty-four, and I ran.",
+"ἐλάλει is imperfect: she started talking and didn’t stop. αὐτῇ τῇ ὥρᾳ: “at that very hour”."
+]
+],
+"judge": [
+[
+"Luke 18:2",
+"Nobody’s man",
+"I don’t fear God, and I don’t care what people think. I used to say so at dinner. It’s a fine thing in a judge, I’d tell them. Nobody can lean on you.",
+"φοβούμενος and ἐντρεπόμενος are both present participles with μή, not οὐ. Participles take μή."
+],
+[
+"Luke 18:5",
+"She came back",
+"Same woman, same shawl, same sentence. She was there when I arrived and there when I left. I started using the side door. She found the side door.",
+"ὑπωπιάζῃ is a boxing word: “to hit under the eye”. Paul uses it of himself in 1 Corinthians 9:27."
+],
+[
+"Luke 18:7",
+"How much more",
+"I gave her justice in the end so that I could have some peace. I’m told somebody made a story out of it. If even that man gives in, he said, what about someone who actually loves you?",
+"οὐ μή with a subjunctive is the strongest “not” in Greek. Here it’s a question, and it can’t be answered no."
+]
+],
+"treasurer": [
+[
+"Acts 8:27",
+"The long road home",
+"I count another person’s gold. I went up to Jerusalem to worship, and I bought a scroll with my own money. It cost more than the chariot. I started reading before we were out of the gate.",
+"ἐληλύθει is a pluperfect, “had come”. You won’t see many. It’s a perfect pushed one step back."
+],
+[
+"Acts 8:30",
+"Someone running",
+"You read aloud, on a road like that. There’s no one to hear. Then a man was running beside my wheel, out of breath, asking me if I understood it. What a question. No. I didn’t.",
+"γινώσκεις ἃ ἀναγινώσκεις: do you know what you’re reading? In Greek, to read is to “know again”."
+],
+[
+"Acts 8:36",
+"Look, water",
+"It’s desert, that road. We’d gone hours without a drop. He’d just reached the end of the story, and I looked up, and there it was. I told the driver to stop.",
+"βαπτισθῆναι is an aorist passive infinitive after κωλύει: “what stops me from being baptised?”"
+]
+],
+"spearman": [
+[
+"Acts 23:23",
+"Nine at night",
+"Four hundred and seventy of us, in the dark, for one man. I thought he must be a general. He was small and going bald, and he thanked the fellow who gave him a horse.",
+"Ἑτοιμάσατε is an aorist command. ἀπὸ τρίτης ὥρας τῆς νυκτός: they counted the hours from sunset."
+],
+[
+"John 19:34",
+"One spear",
+"I didn’t know him, the man who did that. We’ve all been given the job of making sure. They say it wasn’t only blood that came out, and that somebody standing there wrote it down.",
+"λόγχῃ is a dative of means: “with a spear”. ἐξῆλθεν is singular, because it agrees with the nearest noun."
+],
+[
+"Acts 23:31",
+"Through the night",
+"Forty miles in the dark, and you listen to every bush. Nobody came. At dawn we handed him over to the horsemen and turned round. I never found out what he’d done.",
+"διὰ νυκτός: διά with a genitive is “through”. With an accusative it would be “because of”."
+]
+],
+"strongman": [
+[
+"Luke 11:21",
+"My house",
+"I have a big door, a big dog and a big club. Things stay where I put them. I’ve slept well for years. Nobody in this town is stronger than I am.",
+"Ὅταν … φυλάσσῃ: ὅταν takes a subjunctive, “whenever he guards”. καθωπλισμένος is perfect: armed and ready."
+],
+[
+"Mark 3:27",
+"First, the rope",
+"People ask how you’d rob a man like me. I tell them, because it’s no secret. You’d have to tie me up first. Then I laugh, and they laugh, and they look at the door.",
+"ἐὰν μὴ … δήσῃ: “unless he ties up”. διαρπάσαι and διαρπάσει differ by one letter: to plunder, he will plunder."
+],
+[
+"Luke 11:22",
+"Someone stronger",
+"He didn’t even hurry. He took the club out of my hand like a father taking a stick from a boy. And here’s the odd thing. When he opened the back rooms, I heard people cheering, and I’d forgotten I had them.",
+"ἰσχυρότερος is comparative, “stronger”, and αὐτοῦ is the genitive that means “than he”."
+]
+],
+"archangel": [
+[
+"Jude 1:9",
+"What I didn’t say",
+"I have a sword that lights itself. I had the enemy in front of me, arguing over a grave, and I had a great deal to say to him. I said three words, and left it there.",
+"Ἐπιτιμήσαι is an optative, for a wish: “may the Lord rebuke you”. There are fewer than seventy in the New Testament."
+],
+[
+"Revelation 12:7",
+"War in heaven",
+"You want to know what it was like. It was loud, and it was very short. They fought back, I’ll give them that. There’s a place up there that’s empty now, and nobody misses them.",
+"τοῦ πολεμῆσαι is an infinitive with a genitive article, for purpose. ἐπολέμησεν is singular: the dragon leads."
+],
+[
+"1 Thessalonians 4:16",
+"One more shout",
+"I’m keeping my voice for something. I don’t know the day. I’ve asked. But when it comes, they’ll hear me in places where nobody has heard anything for a very long time.",
+"ἀναστήσονται is a future middle: “they will rise”. πρῶτον is a neuter used as an adverb, “first”."
+]
+],
+"king": [
+[
+"Matthew 1:6",
+"Jesse’s youngest",
+"I was with the sheep when they sent for me. I had seven brothers, and nobody had thought to mention me. I still think better out of doors.",
+"ἐγέννησεν drives the whole chapter: “fathered”. Names from Hebrew often have no endings, so the article shows the case."
+],
+[
+"Acts 13:22",
+"After my own heart",
+"You know what I did. Everyone does. It’s written down. So when I hear what was said about me, I don’t think it’s praise. I think it’s mercy, and I’ve got a song about that.",
+"ἤγειρεν Δαυὶδ εἰς βασιλέα: raised him “to be” king. εἰς often says what something turns into."
+],
+[
+"1 Timothy 6:15",
+"King of kings",
+"I wore a crown for forty years, and it pinched. I used to look up at night, the way I did with the sheep, and it was a relief to know that I wasn’t really the one in charge.",
+"βασιλεὺς τῶν βασιλευόντων: a king “of those who are being kings”. It’s a participle, as if their turn were only for now."
+]
+],
+"priest": [
+[
+"Hebrews 5:1",
+"Chosen from people",
+"They dress me in the morning. It takes a while. There are bells on the hem so they can hear me moving. Under it all I’m a man with a bad knee, and that’s rather the point of me.",
+"λαμβανόμενος and καθίσταται are both passive. He’s taken and he’s appointed. He doesn’t volunteer."
+],
+[
+"Hebrews 9:7",
+"Once a year",
+"One day in the year, I go behind the curtain. It’s dark. I don’t linger. I have blood in a bowl for the people outside, and first of all for me.",
+"ἅπαξ τοῦ ἐνιαυτοῦ: “once in the year”, a genitive of time. Hebrews will soon use ἅπαξ for something done once for all."
+],
+[
+"Hebrews 4:15",
+"One who knows",
+"I’ve heard a lot of confessions. I try not to look surprised. The best priest would be someone who had really felt the pull of it, every bit, and had never once given in. I used to think that there couldn’t be one.",
+"Two negatives make a strong yes: οὐ … ἔχομεν and μὴ δυνάμενον. “We don’t have one who can’t.”"
+]
+],
+"witness": [
+[
+"Acts 1:8",
+"To the end of the earth",
+"A witness doesn’t need to be clever. I’m asked what I saw, and I say it. That’s all. I hadn’t understood how far I’d have to go to say it.",
+"ἔσεσθε is the future of εἰμί: a promise more than a command. ἕως takes a genitive: “as far as the end”."
+],
+[
+"Hebrews 12:1",
+"The crowd",
+"You think you’re alone out there. Then you get the feeling that the seats are full. All the ones who ran it before you are up on their feet, and one or two of them are shouting your name.",
+"τρέχωμεν is a subjunctive with no ἵνα: “let us run”. The long ω is what tells you."
+],
+[
+"Revelation 11:3",
+"In sackcloth",
+"It’s rough and it itches, and it’s meant to. Two of us, for three and a half years, in a city that covered its ears. I’ve been asked if I was afraid. I said what I’d seen. I still do.",
+"δώσω … καὶ προφητεύσουσιν: “I will give, and they will prophesy”. ἡμέρας is accusative, for how long."
+]
+]
+};
 </script><script>// Memory hooks: English words that come from, or share a root with, a Greek word in the game. word|English relatives
 const HOOK = Object.fromEntries(`λύω|analyse, paralysis, catalyst
 λέγω|dialect, lexicon
@@ -9060,7 +9787,7 @@ const W = Object.fromEntries(WORDS.map(w => [w.g, w]));
 for (const t of Object.values(TRAILS)) for (const r of t.regions) r.ids = r.w.split(' ');
 const GAP = [0, 10 * MIN, DAY, 3 * DAY, 7 * DAY, 16 * DAY, 35 * DAY, 90 * DAY];
 const GENS = [['pen', 'Reed pens', 'Cut fresh each morning', 25, .5], ['lamp', 'Oil lamps', 'The scribes can work at night', 300, 4], ['press', 'Papyrus presses', 'More sheets, fewer splinters', 3500, 28], ['desk', 'Scribes’ desks', 'One reads aloud, ten write', 4e4, 180], ['hall', 'Copying halls', 'A whole building of scratching pens', 5e5, 1100]];
-const fresh = () => ({ v: 1, ink: 0, run: 0, n: 0, gen: {}, words: {}, trail: 'g', reg: { g: 0, m: 0, r: 0, s: 0, h: 0, k: 0 }, partner: '', leaves: 0, lure: 0, lures: 0, scrolls: 2, jar: 0, bas: {}, streak: 0, lastDay: '', day: '', dayN: 0, daily: '', mat: { t: 12, s: 6, b: 1 }, fort: { era: 1, wall: 1, perk: {} }, heavy: false, pd: {}, wave: 1, team: [], bag: [], eq: [], best: {}, tal: {}, dry: [0, 0], iid: 0, gx: 0, look: 0, ft: 'defend', renown: 0, xp: 0, ch: 0, pity: 0, gift: 0, giftDay: '', mute: true, sv: 0, tip: {}, pt: {}, art: '', bk: 0, bkd: {}, vo: 'e', q: { day: '', list: [], got: 0 }, fc: {}, tr: { p: [0, 0, 0, 0, 0], seen: [] }, badges: {}, drafts: {}, boss: {}, bb: {}, wk: null, wkn: 0, race: { best: 0, got: 0 }, gw: {}, top: 0, rd: {}, rs: {}, rl: '', rh: 0, vr: 0, jr: [], tun: {}, pln: {}, fixd: 0, fxn: 0, pc: 0, ac: .82, acn: 0, ar: 1, st0: 0, aim: '', bonds: {}, deal: null, dun: {}, dk: {}, hunt: {}, kill: {}, pl: 150, gp: [0, 0], gn: 0, gl: {}, wy: {}, ex: {}, xw: {}, pp: {}, sc: {}, ln: 0, cf: {}, hu: { n: 0, day: '' }, hero: 'fisher', hs: { fisher: 1 }, hc: {}, ha: {}, wish: '', sm: {}, mv: {}, my: {}, hp: [0, 0], dyp: { d: '', a: 0, b: 0 }, wkp: { w: 0, n: 0 }, hv: 1, mk: { d: '', n: 0 }, bv: 2, ez: null, me: { n: '', id: '', pic: 'h:fisher', bg: 'g0', fr: 'f0', ti: '' }, co: { d: {}, m: 'm0', t: 't0', b: {}, s: {} }, fr: {}, bstk: 0, jy: null, jyd: {}, jyn: 0, wc: null, wcn: 0, wch: {}, at: now() });
+const fresh = () => ({ v: 1, ink: 0, run: 0, n: 0, gen: {}, words: {}, trail: 'g', reg: { g: 0, m: 0, r: 0, s: 0, h: 0, k: 0 }, partner: '', leaves: 0, lure: 0, lures: 0, scrolls: 2, jar: 0, bas: {}, streak: 0, lastDay: '', day: '', dayN: 0, daily: '', mat: { t: 12, s: 6, b: 1 }, fort: { era: 1, wall: 1, perk: {} }, heavy: false, pd: {}, wave: 1, team: [], bag: [], eq: [], best: {}, tal: {}, dry: [0, 0], iid: 0, gx: 0, look: 0, ft: 'defend', renown: 0, xp: 0, ch: 0, pity: 0, gift: 0, giftDay: '', mute: true, sv: 0, tip: {}, pt: {}, art: '', bk: 0, bkd: {}, vo: 'e', q: { day: '', list: [], got: 0 }, fc: {}, tr: { p: [0, 0, 0, 0, 0], seen: [] }, badges: {}, drafts: {}, boss: {}, bb: {}, wk: null, wkn: 0, race: { best: 0, got: 0 }, gw: {}, top: 0, rd: {}, rs: {}, rl: '', rh: 0, vr: 0, jr: [], tun: {}, pln: {}, fixd: 0, fxn: 0, pc: 0, ac: .82, acn: 0, ar: 1, st0: 0, aim: '', bonds: {}, deal: null, dun: {}, dk: {}, hunt: {}, kill: {}, pl: 150, gp: [0, 0], gn: 0, gl: {}, wy: {}, ex: {}, xw: {}, pp: {}, sc: {}, ln: 0, cf: {}, hu: { n: 0, day: '' }, hero: 'fisher', hs: { fisher: 1 }, hc: {}, ha: {}, wish: '', sm: {}, mv: {}, my: {}, hp: [0, 0], dyp: { d: '', a: 0, b: 0 }, wkp: { w: 0, n: 0 }, hv: 1, mk: { d: '', n: 0 }, bv: 2, ez: null, me: { n: '', id: '', pic: 'h:fisher', bg: 'g0', fr: 'f0', ti: '' }, co: { d: {}, m: 'm0', t: 't0', b: {}, s: {} }, fr: {}, bstk: 0, tl: {}, jy: null, jyd: {}, jyn: 0, wc: null, wcn: 0, wch: {}, at: now() });
 let S = fresh(), tab = 'field', B = null, Vb = null, Tr = null, R = null, Z = null, Pd = null, sel = '', note = '', cloud = null, cloudReady = false, dirty = false, q = '', filt = 'all';
 const today = (d = new Date()) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const dayNo = s => Math.round(new Date(s + 'T12:00').getTime() / DAY);
@@ -9107,7 +9834,7 @@ function merge(a, b) {
   m.bas = most(m.bas, lo.bas); for (const k in m.bas) if (m.words[k]) delete m.bas[k];
   for (const [k, x] of Object.entries(lo.pd || {})) if (!(m.pd[k]?.m >= x.m)) m.pd[k] = { ...x };
   m.badges = { ...lo.badges, ...m.badges }; m.drafts = { ...lo.drafts, ...m.drafts }; m.best = most(m.best, lo.best); for (const k of ['boss', 'bb', 'race', 'gw', 'bonds', 'dun', 'kill', 'gl', 'pp', 'sc', 'ex', 'xw', 'hu', 'tip', 'bkd', 'sm', 'mv', 'rd', 'rs']) m[k] = most(m[k], lo[k]); m.my = { ...lo.my, ...m.my }; m.wish ||= lo.wish; for (const id in { ...m.hs, ...lo.hs }) if (HEROES[id] && hSum(lo, id) > hSum(m, id)) for (const k of ['hs', 'hc', 'ha']) if (lo[k]?.[id]) m[k][id] = lo[k][id]; else delete m[k][id]; m.pt = { ...lo.pt, ...m.pt }; m.bk ||= lo.bk; m.art ||= lo.art; if ((lo.wk?.w || 0) > (m.wk?.w || 0) || lo.wk?.w === m.wk?.w && lo.wk?.done) m.wk = lo.wk; m.fort = { ...most(m.fort, lo.fort), perk: { ...lo.fort?.perk, ...m.fort?.perk } };
-  m.me = { ...m.me, ...(m.me?.n || !lo.me?.n ? {} : lo.me) }; m.co = { ...m.co, d: { ...lo.co.d, ...m.co.d }, b: most(m.co.b, lo.co.b), s: most(m.co.s, lo.co.s) }; for (const [b, x] of Object.entries(lo.jyd || {})) m.jyd[b] = Math.max(m.jyd[b] || 0, x); m.jyn = Math.max(m.jyn || 0, lo.jyn || 0); m.wcn = Math.max(m.wcn || 0, lo.wcn || 0); m.wch = most(m.wch, lo.wch); if (lo.wc && (!m.wc || lo.wc.w > m.wc.w || lo.wc.w === m.wc.w && lo.wc.b > m.wc.b)) m.wc = { ...lo.wc, got: Math.max(lo.wc.got || 0, m.wc?.w === lo.wc.w ? m.wc.got || 0 : 0) }; for (const [k, f] of Object.entries(lo.fr || {})) if (!m.fr[k] || f.a > m.fr[k].a) m.fr[k] = f; m.bstk = Math.max(m.bstk || 0, lo.bstk || 0, lo.streak || 0);
+  m.me = { ...m.me, ...(m.me?.n || !lo.me?.n ? {} : lo.me) }; m.co = { ...m.co, d: { ...lo.co.d, ...m.co.d }, b: most(m.co.b, lo.co.b), s: most(m.co.s, lo.co.s) }; for (const [b, x] of Object.entries(lo.jyd || {})) m.jyd[b] = Math.max(m.jyd[b] || 0, x); m.tl = most(m.tl, lo.tl); m.jyn = Math.max(m.jyn || 0, lo.jyn || 0); m.wcn = Math.max(m.wcn || 0, lo.wcn || 0); m.wch = most(m.wch, lo.wch); if (lo.wc && (!m.wc || lo.wc.w > m.wc.w || lo.wc.w === m.wc.w && lo.wc.b > m.wc.b)) m.wc = { ...lo.wc, got: Math.max(lo.wc.got || 0, m.wc?.w === lo.wc.w ? m.wc.got || 0 : 0) }; for (const [k, f] of Object.entries(lo.fr || {})) if (!m.fr[k] || f.a > m.fr[k].a) m.fr[k] = f; m.bstk = Math.max(m.bstk || 0, lo.bstk || 0, lo.streak || 0);
   for (const [k, x] of Object.entries(lo.wy || {})) if (!m.wy[k] || x[0] + x[1] > m.wy[k][0] + m.wy[k][1]) m.wy[k] = [...x]; if ((lo.hu?.day || '') > (m.hu?.day || '')) m.hu.day = lo.hu.day;
   m.tr = { ...m.tr, p: (m.tr?.p || [0, 0, 0, 0, 0]).map((x, i) => Math.max(x, lo.tr?.p?.[i] || 0)), bk: most(m.tr?.bk, lo.tr?.bk) };
   for (const k of ['xp', 'wave', 'leaves', 'renown', 'jar', 'iid', 'wkn', 'top', 'st0', 'gn']) m[k] = Math.max(m[k] || 0, lo[k] || 0);
@@ -9858,7 +10585,7 @@ function heroCard(id) {
   const H = HEROES[id], n = S.hs[id] || 0, on = S.hero === id, t = rOf(id), need = hNeed(id), c = S.hc[id] || 0, up = hReady(id), low = H.n.toLowerCase();
   return `<div class="hcard r${t}"><div class="hpic" data-poke="${H.g}">${heroBack(id)}${hArt(id)}</div><div><p class="tags"><b class="rn r${t}">${HRAR[t]}</b>${S.ha[id] ? ` <span>was ${RAR[H.r]}</span>` : ''}</p><h2>${G(H.g)}, ${low}</h2><p>${H.line} <span class="src">${H.ref}</span></p>${n ? stars5(n) : ''}
 ${need ? `<div class="copies"><b>${up ? n < TOPSTAR ? 'Ready for a star' : `Ready to become ${HRAR[t + 1]}` : `${Math.min(c, need)} of ${need} cop${need > 1 ? 'ies' : 'y'} for ${n < TOPSTAR ? 'the next star' : HRAR[t + 1]}`}</b><span class="bar"><i style="width:${Math.min(1, c / need) * 100}%"></i></span>${up ? `<button class="go" data-hup="${id}">${n < TOPSTAR ? `Add a star` : `Ascend to ${HRAR[t + 1]}`}</button>` : ''}${c > need ? `<small>${c} copies kept</small>` : ''}</div>` : n ? '<p class="note"><b>Radiant, with five stars.</b> There’s nothing higher. More copies turn into pearls.</p>' : ''}
-<ul>${traitsOf(id).map(x => `<li>${cap(x)}</li>`).join('')}</ul><p><b>${H.un}.</b> ${ultSay(id)}</p><p>Gear made for <b>${TYPES[H.k][0]}</b> heroes is half as strong again here.</p><div class="acts">${on ? `<button class="wake" data-do="wearGo">Change their look</button>` : n ? `<button class="go" data-hero="${id}">Send out the ${low}</button>` : joined(id) ? `<button class="wake" data-sb="hero" data-tab2="summon">Summon heroes</button>` : `<p class="note">The ${low} joins the summons when you reach ${joinsAt(id)}.</p>`}${n && swapFrom(id).length > 2 ? `<button class="soft" data-hswap="${id}">Swap 3 spare copies for one<small>Uses ${swapSay(id)}</small></button>` : ''}${hLeft(id) && joined(id) ? `<button class="soft" data-wish="${id}" aria-pressed="${S.wish === id}">${S.wish === id ? 'Stop wishing' : 'Wish for this hero'}</button>` : ''}</div>${more('How stars and ascending work', `<p>Every repeat of a hero is kept as a copy. Copies buy stars: each one is 4.5% more strength and stronger skills.</p><p>Each tier is a quarter stronger than the one below, so a new hero of a higher tier beats even a five-star one beneath it.</p><p>At five stars, more copies lift the hero a whole tier: Common, Uncommon, Rare, Godlike, then Radiant. Any hero can get there. Each time, ${H.un.replace(/!$/, '')} hits a quarter harder, you get one more path step, and the stars start again on top. Three spare copies of other heroes in the same tier can also be swapped for one you want.</p>`)}</div></div>`;
+<ul>${traitsOf(id).map(x => `<li>${cap(x)}</li>`).join('')}</ul><p><b>${H.un}.</b> ${ultSay(id)}</p><p>Gear made for <b>${TYPES[H.k][0]}</b> heroes is half as strong again here.</p><div class="acts">${on ? `<button class="wake" data-do="wearGo">Change their look</button>` : n ? `<button class="go" data-hero="${id}">Send out the ${low}</button>` : joined(id) ? `<button class="wake" data-sb="hero" data-tab2="summon">Summon heroes</button>` : `<p class="note">The ${low} joins the summons when you reach ${joinsAt(id)}.</p>`}${n && swapFrom(id).length > 2 ? `<button class="soft" data-hswap="${id}">Swap 3 spare copies for one<small>Uses ${swapSay(id)}</small></button>` : ''}${hLeft(id) && joined(id) ? `<button class="soft" data-wish="${id}" aria-pressed="${S.wish === id}">${S.wish === id ? 'Stop wishing' : 'Wish for this hero'}</button>` : ''}</div>${taleHtml(id)}${more('How stars and ascending work', `<p>Every repeat of a hero is kept as a copy. Copies buy stars: each one is 4.5% more strength and stronger skills.</p><p>Each tier is a quarter stronger than the one below, so a new hero of a higher tier beats even a five-star one beneath it.</p><p>At five stars, more copies lift the hero a whole tier: Common, Uncommon, Rare, Godlike, then Radiant. Any hero can get there. Each time, ${H.un.replace(/!$/, '')} hits a quarter harder, you get one more path step, and the stars start again on top. Three spare copies of other heroes in the same tier can also be swapped for one you want.</p>`)}</div></div>`;
 }
 const wornBy = () => { const col = s => `<div class="gc" role="group" aria-label="${cap(SLOTS[s])}">${[...Array(slots())].map((_, p) => { const y = bag(S.eq[p]?.[s]); return y ? cell(y).replace('<em>Worn</em>', '') : `<button class="cell none" data-bagto="${s}" aria-label="Choose ${SLOTS[s]}"><small>${SLOT[s]}</small></button>` }).join('')}</div>`; return [col('w'), col('a'), col('c')] };
 /* three companions: what each one does, and the phrases they make together */
@@ -10558,7 +11285,7 @@ function field() {
     mid = `<div class="team">${team.map((k, i) => `<div class="mon t${i}" title="${W[k].en}" data-poke="${k}: ${esc(W[k].en.split(/[,;]/)[0])}">${pics(k, { sleep: due(k), flip: i === 1 || i === 3, rim: 1 })}</div>`).join('')}<div class="hz home_" data-poke="${HEROES[S.hero].n}">${hArt(S.hero, { gear: wornArt(), rim: 1 })}</div></div>`;
     const n = got(r), all = r.ids.length, i = S.reg[S.trail], nxt = regs()[i + 1], on_ = n === all && nextPlace();
     pan = `<div class="hero home"><div><small>${r.ref ? r.ref + '. ' : ''}${n} of ${all} words caught</small><h2>${r.n}</h2><span class="bar"><i style="width:${n / all * 100}%"></i></span>${nxt && !open(i + 1) ? `<p>Catch ${6 - n} more to reach ${nxt.n}.</p>` : ''}</div><div class="acts"><button class="go" data-do="explore">${n < all ? 'Find a wild word' : on_ ? `On to ${on_.r.n}` : 'Spar here'}</button>${n === all && on_ ? '<button class="soft" data-do="spar">Spar here</button>' : ''}${d.length ? `<button class="wake" data-do="wake">Wake ${d.length}</button>` : ''}</div></div>${note ? `<p class="note" role="status">${note}</p>` : ''}
-<div><h2>Up next</h2><div class="rail">${coachCard()}${pullCard()}${growCard()}${roadCard()}${wcCard()}${jyCard()}${rankCard()}${pgCard()}${lessonCard()}${S.bk ? railCard(`data-chd="${S.bk}"`, matIcon('b'), `Chapter ${S.bk} drill`, BOOK[S.bk - 1].t) : ''}${caught().length < 5 && !Object.keys(S.ex).length ? '' : exCard()}${huntCard()}${chartsDue().length ? railCard('data-tab="lessons:para"', matIcon('b'), 'Paradigms due', `${chartsDue().length} to refresh`) : ''}${caught().length < 8 && !S.badges[r.v] ? '' : railCard('data-do="boss"', matIcon('s'), `${S.badges[r.v] ? 'Replay' : 'Battle'} ${r.v}`, S.badges[r.v] ? 'Badge won' : 'Win its badge')}${caught().some(k => W[k].forms.length) ? railCard('data-do="drill"', matIcon('t'), 'Practise forms', 'Your weakest endings') : ''}</div></div>
+<div><h2>Up next</h2><div class="rail">${coachCard()}${pullCard()}${growCard()}${roadCard()}${taleCard()}${wcCard()}${jyCard()}${rankCard()}${pgCard()}${lessonCard()}${S.bk ? railCard(`data-chd="${S.bk}"`, matIcon('b'), `Chapter ${S.bk} drill`, BOOK[S.bk - 1].t) : ''}${caught().length < 5 && !Object.keys(S.ex).length ? '' : exCard()}${huntCard()}${chartsDue().length ? railCard('data-tab="lessons:para"', matIcon('b'), 'Paradigms due', `${chartsDue().length} to refresh`) : ''}${caught().length < 8 && !S.badges[r.v] ? '' : railCard('data-do="boss"', matIcon('s'), `${S.badges[r.v] ? 'Replay' : 'Battle'} ${r.v}`, S.badges[r.v] ? 'Badge won' : 'Win its badge')}${caught().some(k => W[k].forms.length) ? railCard('data-do="drill"', matIcon('t'), 'Practise forms', 'Your weakest endings') : ''}</div></div>
 <div class="today"><h2>Today’s quests</h2><div class="list">${quests().list.map(t => `<div class="${t.n >= t.goal ? 'done' : ''}"><span class="tick" aria-hidden="true"></span><b>${qName(t)}</b><small>${t.n >= t.goal ? 'Done' : `${t.n} of ${t.goal}`}</small><span class="bar"><i style="width:${t.n / t.goal * 100}%"></i></span></div>`).join('')}</div><button class="cb" data-do="chest" ${S.ch ? '' : 'disabled'}>${CHEST(false)}<b>${S.ch ? `Open chest (${S.ch})` : 'No chests yet'}</b><small>${S.ch ? 'Something good every time' : 'Finish all three quests for two'}</small></button></div>
 ${caught().length < 6 ? '' : `<div class="qs">${coverCard()}${bossCard()}</div>`}
 <div><h2>${TRAILS[S.trail].name}</h2><p class="say">${TRAILS[S.trail].sub}.</p></div><div class="map">${regs().map((x, j) => `<button data-reg="${j}" ${open(j) ? '' : 'disabled'} aria-pressed="${j === i}"><b>${x.n}</b><small>${open(j) ? `${got(x)}/${x.ids.length}${S.badges[x.v] ? ', badge' : ''}` : 'Locked'}</small><span style="width:${got(x) / x.ids.length * 100}%"></span></button>`).join('')}</div>${trailPick()}`;
@@ -10658,7 +11385,7 @@ ${canSay ? `<button class="era wk" data-do="hearGo"><b>Listening battle</b><smal
 const notesView = () => `<section class="band"><h2>Notes for each region</h2><p class="lead">${TRAILS[S.trail].name}. ${TRAILS[S.trail].sub}. Switching trails keeps every word you’ve caught.</p>${trailPick()}</section><section class="panel">${endings()}</section><section class="panel less">${regs().map((r, i) => `<article><div><small>${r.n}${r.ref ? ', ' + r.ref : ''}</small><h2>${r.t}</h2><p>${r.p}</p><p class="ex">${r.x}</p></div><table><thead><tr>${r.c.map(x => `<th>${x}</th>`).join('')}</tr></thead><tbody>${r.r.map(x => `<tr>${x.map((y, j) => /[\u0370-\u03ff\u1f00-\u1fff]/.test(y) ? `<td class="gk" lang="grc">${y}</td>` : `<td>${y}</td>`).join('')}</tr>`).join('')}</tbody></table></article>`).join('')}</section>`;
 
 const optFit = q => { const n = q.gk ? Math.max(...q.opts.map(o => o.normalize('NFD').replace(/[\u0300-\u036f]/g, '').length)) : 0; return n > 8 ? 'long' : n > 6 ? 'mid' : '' };
-const VIEWS = { field, fort: fortView, ink: inkView, codex: codexShell, me: meView, jy: jyView, wc: wcView, verse: verseView, lessons: lessonsView, summon: () => T && T.tab === 'summon' ? tView() : summonView() };
+const VIEWS = { field, fort: fortView, ink: inkView, codex: codexShell, me: meView, jy: jyView, wc: wcView, tale: tlView, verse: verseView, lessons: lessonsView, summon: () => T && T.tab === 'summon' ? tView() : summonView() };
 /* in a fight the tabs step aside and one button leaves */
 const busy = () => T && T.tab === tab ? 'tquit' : tab === 'field' ? B && 'stop' : tab === 'fort' ? Z ? 'zquit' : R && 'flee' : tab === 'verse' ? Rd ? 'rdOut' : Pg ? 'pgOut' : Ex ? 'exOut' : Tr ? 'tend' : Vb && 'vend' : tab === 'lessons' ? Pd ? 'pend' : Ls ? 'lquit' : Lt === 'write' && Cp && 'cend' : '';
 function draw() {
@@ -11084,6 +11811,31 @@ const wcCard = () => { if (caught().length < 12) return ''; const c = S.wc?.w ==
 const wcDo = { wcOpen: () => { T = null; tab = 'wc'; draw(); scrollTo(0, 0) }, wcGo, wcAgain: () => { T = null; wcGo() }, wcShare: async () => { const t = wcText(); if (navigator.share) { try { await navigator.share({ text: t }); return } catch (e) { if (e?.name === 'AbortError') return } } put(t, 'Copied. Paste it anywhere.') } };
 const wcClick = () => false;
 /* </weekly> */
+/* <stories> */
+/* ---------- hero stories: three chapters each, told by the hero, opened by stars, and each one ends in a verse you read for yourself (stories.js) ---------- */
+let Ty = null; const TSTAR = [1, 3, 5], tlOf = id => S.tl[id] || 0, tlStars = id => S.ha[id] ? 5 : S.hs[id] || 0, tlOpen = (id, i) => tlStars(id) >= TSTAR[i] && tlOf(id) >= i, tlReady = () => Object.keys(S.hs).filter(id => TALES[id] && tlOf(id) < 3 && tlOpen(id, tlOf(id))), TPAY = [15, 30, 60];
+async function tlGo(id, i) {
+  if (!TALES[id]?.[i] || !tlOpen(id, i)) return; const [ref, t, say_, see] = TALES[id][i], k = ref.lastIndexOf(' '), b = ref.slice(0, k), r = ref.slice(k + 1); Ty = { id, i, ref, t, say: say_, see, step: 'load' }; tab = 'tale'; T = null; draw(); scrollTo(0, 0); const me = Ty;
+  try { me.ch = await chapterOf(b, +r.split(':')[0]) } catch { if (Ty === me) { Ty = null; tab = 'fort'; S.ft = 'hero'; toast('That verse didn’t load. Go online once and it will be kept for later.'); draw() } return } if (Ty !== me) return; me.v = me.ch.find(v => v.r === r); me.step = 'say'; draw();
+}
+function tlAsk() {
+  const { v, ch, ref, id } = Ty, w = v.w, all = ch.flatMap(x => x.w), big = x => clean(x[0]), pick = shuf(w.map((x, j) => ({ x, j })).filter(({ x }) => x[3] !== 'ὁ' && !/^(Conj|Particle)/.test(x[2]) && x[3][0] === x[3][0].toLowerCase())).filter((a, i, l) => l.findIndex(b => b.x[3] === a.x[3]) === i), line = j => { const lo = Math.max(0, j - 4); return { vw: w.slice(lo, j + 5).map(y => y[0]), at: [j - lo], always: 1, ref } };
+  const mean = pick.sort((a, b) => wKnown(a.x[3]) - wKnown(b.x[3])).slice(0, 3).map(({ x, j }) => () => ({ kind: 'xw', ...line(j), big: x[3], ask: `What does ${G(big(x))} mean?`, opts: [x[1], ...shuf([...new Set(all.filter(y => y[3] !== x[3] && y[3] !== 'ὁ' && y[1] !== x[1]).map(y => y[1]))]).slice(0, 3)], a: x[1], hit: () => { S.xw[x[3]] = (S.xw[x[3]] || 0) + 1 } }));
+  const form = shuf(w.map((x, j) => ({ x, j })).filter(({ x }) => /^Verb,/.test(x[2]))).concat(shuf(w.map((x, j) => ({ x, j })).filter(({ x }) => /^Noun,/.test(x[2])))).slice(0, 2).map(({ x, j }) => () => { const p = x[2].split(',')[0]; return { kind: 'xparse', ...line(j), big: big(x), ask: `What is ${G(big(x))} here?`, opts: [x[2], ...shuf([...new Set(all.filter(y => y[2].startsWith(p + ',') && y[2] !== x[2]).map(y => y[2]))]).slice(0, 3)], a: x[2], why: `From ${G(x[3])}, “${esc(x[1])}”.` } }).filter(f => f().opts.length > 2);
+  const near_ = ch.filter(x => x !== v).sort((a, b) => Math.abs(+a.r.split(':')[1] - +v.r.split(':')[1]) - Math.abs(+b.r.split(':')[1] - +v.r.split(':')[1])).slice(0, 5), last = () => ({ kind: 'phrase', big: w.map(x => x[0]).join(' '), ask: 'So what does the whole verse say?', opts: [v.e, ...shuf(near_).slice(0, 3).map(x => x.e)], a: v.e, why: `${ref}.` });
+  const H = HEROES[id]; quiz({ tab: 'tale', title: Ty.t, sub: ref, sc: { k: ['lake', 'desert', 'temple'][Ty.i] }, foe: () => hArt(id, { full: 1 }), queue: [...mean, ...form, last], done: win => { const me = Ty; T = null; if (!me) return; me.step = win ? 'end' : 'say'; me.lost = !win; if (win) { const nu = tlOf(id) === me.i; if (nu) { S.tl[id] = me.i + 1; me.pay = pearl(TPAY[me.i]); if (me.i === 2) S.ch++; xp(40 + me.i * 30) } else me.pay = 0; me.nu = nu } } });
+}
+function tlView() {
+  if (T && T.tab === 'tale') return tView(); const X = Ty; if (!X) { tab = 'fort'; S.ft = 'hero'; return fortView() } const H = HEROES[X.id], top = `<div class="tale r${rOf(X.id)}">${heroBack(X.id)}<div>${hArt(X.id)}</div></div><small>${H.n}, chapter ${X.i + 1} of 3</small><h1>${X.t}</h1>`;
+  if (X.step === 'load') return `<section class="panel top">${top}</section>`;
+  if (X.step === 'say') return `<section class="panel top">${top}${X.lost ? '<p class="note">Not this time. Read it over, then try again.</p>' : ''}<p class="big tsay">“${X.say}”</p><div class="read"><small>${X.ref}</small><p class="gk line" lang="grc">${X.v.w.map((w, i) => `<button data-ts="${i}" class="${X.at === i ? 'cur' : ''}">${w[0]}</button>`).join(' ')}</p>${X.at != null ? (w => `<p class="gl"><b class="gk" lang="grc">${w[3]}</b> ${esc(w[1])}. ${w[2]}</p>`)(X.v.w[X.at]) : '<p class="gl say">Tap a word to look it up. Then see if you can read it without.</p>'}</div><div class="acts"><button class="go" data-do="tlAsk">I’m ready</button><button class="soft" data-do="tlOut">Not now</button></div></section>`;
+  const nx = X.i < 2 && tlOpen(X.id, X.i + 1); return `<section class="panel top">${top}<p class="gk vline" lang="grc">${X.v.w.map(w => w[0]).join(' ')}</p><p>${esc(X.v.e)}</p><section class="coach"><small>In the Greek</small><p>${X.see.replace(/[\u0370-\u03ff\u1f00-\u1fff᾽]+(?:[ ,…]+[\u0370-\u03ff\u1f00-\u1fff᾽]+)*/g, m => G(m))}</p></section>${X.nu ? `<p><b>+${X.pay} pearls${X.i === 2 ? ' and a chest' : ''}.</b> ${X.i === 2 ? `You know the whole story of the ${H.n.toLowerCase()} now.` : nx ? '' : `The next chapter opens at ${TSTAR[X.i + 1]} stars.`}</p>` : ''}<div class="acts">${nx ? `<button class="go" data-tale="${X.id}:${X.i + 1}">Next chapter</button>` : ''}<button class="${nx ? 'soft' : 'go'}" data-do="tlOut">Done</button></div><p class="src">The story is imagined. The verse is not.</p></section>`;
+}
+const taleHtml = id => TALES[id] && S.hs[id] ? `<div class="tchs"><h3>Story</h3>${TALES[id].map((c, i) => { const op = tlOpen(id, i), dn = tlOf(id) > i; return `<button data-tale="${id}:${i}" ${op ? '' : 'disabled'} class="${dn ? 'dn' : op ? 'nw' : ''}"><i>${i + 1}</i><span><b>${op || dn ? c[1] : 'Not yet'}</b><small>${dn ? `Read. ${c[0]}` : op ? `${c[0]}, ${TPAY[i]} pearls` : tlStars(id) < TSTAR[i] ? `Opens at ${TSTAR[i]} stars` : 'Read the chapter before it'}</small></span></button>` }).join('')}</div>` : '';
+const taleCard = () => { const a = tlReady(); if (!a.length || caught().length < 8) return ''; const id = a.includes(S.hero) ? S.hero : a[0], i = tlOf(id); return railCard(`data-tale="${id}:${i}"`, hArt(id, { dark: 1 }), `${HEROES[id].n}’s story`, `Chapter ${i + 1}: ${TALES[id][i][1]}`) };
+const tlDo = { tlAsk, tlOut: () => { const id = Ty?.id; Ty = null; T = null; tab = 'fort'; S.ft = 'hero'; hSee = id || ''; draw(); $('.hcard')?.scrollIntoView({ block: 'start' }) } };
+function tlClick(d) { if (d.tale) { const [id, i] = d.tale.split(':'); tlGo(id, +i) } else if (d.ts) { Ty.at = Ty.at === +d.ts ? null : +d.ts; draw() } else return false; return true }
+/* </stories> */
 /* <paths3> */
 /* ---------- journeys: a road of choices through a book. Tries carry over from stop to stop, denarii buy help, and the nine fruits of Galatians 5:22–23 last until the road ends ---------- */
 const FRUIT = { love: ['ἀγάπη', 'love', 'Each passage you read gives a try back.'], joy: ['χαρά', 'joy', 'A fight won without a miss gives a try back.'], peace: ['εἰρήνη', 'peace', 'Resting gives back every try.'], patience: ['μακροθυμία', 'patience', 'Two more tries, for the whole road.'], kind: ['χρηστότης', 'kindness', 'Merchants charge you half.'], good: ['ἀγαθωσύνη', 'goodness', 'You find half as many denarii again.'], faith: ['πίστις', 'faith', 'The first miss in every fight costs nothing.'], gentle: ['πραΰτης', 'gentleness', 'Crowned foes ask two fewer questions.'], control: ['ἐγκράτεια', 'self-control', 'One wrong answer is struck out of every question.'] };
@@ -11173,7 +11925,7 @@ const jyCard = () => caught().length < 5 ? '' : S.jy ? railCard('data-do="jyOpen
 const jyDo = { jyOpen: () => { tab = 'jy'; T = Ex = null; draw(); scrollTo(0, 0) }, jyNew: () => jyGo(), jyBack: jyAfter };
 function jyClick(d) { if (d.jgo) { const [r, c] = d.jgo.split(':'); jyStop(+r, +c) } else if (d.jy) jyAct(d.jy); else if (d.jbuy) jyBuy(d.jbuy); else if (d.jx) { jyX = +d.jx; draw() } else return false; return true }
 /* </paths3> */
-const DO = { share: () => shareGame(toast), ...meDo, ...jyDo, ...wcDo, retryGo, coachOut: () => { Jn = null; Jk = ''; T = null; tab = 'lessons'; Lt = 'coach'; draw(); scrollTo(0, 0) }, planWords: () => { const z = dues(), n = planDay().z || 8; review(z.length ? z.slice(0, 12) : [...caught()].sort((a, b) => (S.words[b].miss || 0) - (S.words[a].miss || 0)).slice(0, n), !z.length); tab = 'field'; draw(); scrollTo(0, 0) }, rdOut: () => { Rd = null; draw(); scrollTo(0, 0) }, rdAsk, rdAll: () => { Rd.step = 'all'; Rd.see = null; draw(); scrollTo(0, 0) }, dexMore: () => { dexN += 120; draw() }, crate_t: () => crate('t'), crate_s: () => crate('s'), crate_b: () => crate('b'), spar, hearGo, bestTeam, resetPath, weakDrill: () => { const ws = stageWeak(S.wave); if (ws.length) weakDrill(ws) }, gkFont: () => { S.plain = !S.plain; save(); greekUi(); draw() }, copyCode: async () => { const t = await toCode(), e = $('#code'); try { await navigator.clipboard.writeText(t); toast('Copied. On your other device, open Your account and add it there.') } catch { if (!e?.isConnected) return; e.value = t; e.focus(); e.select(); toast('Your code is in the box, selected. Copy it from there.') } },
+const DO = { share: () => shareGame(toast), ...meDo, ...jyDo, ...wcDo, ...tlDo, retryGo, coachOut: () => { Jn = null; Jk = ''; T = null; tab = 'lessons'; Lt = 'coach'; draw(); scrollTo(0, 0) }, planWords: () => { const z = dues(), n = planDay().z || 8; review(z.length ? z.slice(0, 12) : [...caught()].sort((a, b) => (S.words[b].miss || 0) - (S.words[a].miss || 0)).slice(0, n), !z.length); tab = 'field'; draw(); scrollTo(0, 0) }, rdOut: () => { Rd = null; draw(); scrollTo(0, 0) }, rdAsk, rdAll: () => { Rd.step = 'all'; Rd.see = null; draw(); scrollTo(0, 0) }, dexMore: () => { dexN += 120; draw() }, crate_t: () => crate('t'), crate_s: () => crate('s'), crate_b: () => crate('b'), spar, hearGo, bestTeam, resetPath, weakDrill: () => { const ws = stageWeak(S.wave); if (ws.length) weakDrill(ws) }, gkFont: () => { S.plain = !S.plain; save(); greekUi(); draw() }, copyCode: async () => { const t = await toCode(), e = $('#code'); try { await navigator.clipboard.writeText(t); toast('Copied. On your other device, open Your account and add it there.') } catch { if (!e?.isConnected) return; e.value = t; e.focus(); e.select(); toast('Your code is in the box, selected. Copy it from there.') } },
   addCode: async () => { const e = $('#code'); try { const d = await fromCode(e.value); e.value = ''; e.blur(); join(d); push(); toast(`Joined. You have ${caught().length} words.`) } catch { toast('That isn’t a whole account code. Copy it again from your other device.') } }, raceGo, zGo, huntGo, exFight, pLearn, pCheck, pCopy, pgOut: () => { if (Pg.step === 'tr') Pg.step = 'hub'; else Pg = null; draw(); scrollTo(0, 0) }, zquit: () => { const d = Z?.def; Z = null; if (d) { tab = d.back; if (tab === 'lessons') { Lt = 'path'; Ls = null } else if (tab === 'fort') S.ft = 'boss' } draw(); scrollTo(0, 0) }, tquit: () => { if (T?.quit) return T.quit(); T = null; if (tab === 'verse' && Ex) { Ex.step = 'scout'; scoutLeg() } draw(); scrollTo(0, 0) }, lquit: () => { Ls = null; draw(); $('.node.next')?.scrollIntoView({ block: 'center' }) }, lnext: () => { Ls.p++; draw(); scrollTo(0, 0) }, lback: () => { Ls.p--; draw(); scrollTo(0, 0) }, exCmp: () => { Ex.step = 'cmp'; draw() }, exOut: () => { if (Ex?.jy) { if (Ex.step === 'done') return jyAfter(); tab = 'jy' } Ex = null; T = null; draw(); scrollTo(0, 0) }, ccheck: composeCheck, cclear: () => { Cp.put = []; Cp.say = ''; draw() }, cend: () => { Cp = null; draw(); scrollTo(0, 0) }, worksAll, ascend, equipBest, fuseAll, advance, pour, pstart: () => { Pd.step = 'fill'; S.pd[Pd.id] ??= { m: 0, due: 0 }; askedAt = now(); draw() }, pend: () => { Pd = null; draw() }, raid, flee: () => { R = null; draw() }, chest, mute: () => { S.mute = muted = !S.mute; save(); muteUi(); if (!muted) sfx('coin') }, go, hint, explore, wake: () => review(dues().slice(0, 20)), stop: () => { B = null; draw() }, boss: () => verseStart(here().v), drill, tcmp: () => { Tr.step = 'end'; draw() }, tend: () => { Tr = null; draw() }, tagain: () => transStart(Tr.lv), 
   vend: () => { Vb = null; draw() }, cmp: () => { Vb.step = 'end'; draw() },
   lure: () => { if (buy(lureCost())) { S.lure++; S.lures++ } }, scroll: () => { if (buy(scrollCost())) S.scrolls++ }, jar: () => { if (buy(jarCost())) S.jar++ },
@@ -11188,7 +11940,7 @@ document.addEventListener('click', e => {
   else if (d.less) { if (lOpen(lIdx(d.less))) { Z = T = null; tab = 'lessons'; Lt = 'path'; Pd = null; Ls = { id: d.less, p: 0 }; draw(); scrollTo(0, 0) } } else if (d.lgo) lessonGo(d.lgo); else if (d.test) testGo(+d.test); else if (d.trial) trialGo(d.trial)
   else if (d.comp) composeGo(+d.comp); else if (d.cput) { Cp.put.push(+d.cput); Cp.say = ''; draw() } else if (d.cback) { Cp.put.splice(+d.cback, 1); Cp.say = ''; draw() } else if (d.craft) craft(+d.craft); else if (d.temper) temper(+d.temper)
   else if (d.jk) { Jk = d.jk; Jn = null; T = null; tab = 'lessons'; Lt = 'coach'; draw(); scrollTo(0, 0) } else if (d.jt) tuneGo(d.jt); else if (d.jn) { const x = S.jr[+d.jn]; if (x) { Jn = { x, q: { ...x }, pick: x.p, ok: false, step: 'told', k: x.k }; Jk = ''; Lt = 'coach'; tab = 'lessons'; draw(); scrollTo(0, 0) } } else if (d.fx) fixGo(+d.fx); else if (d.rc) { const [k, n] = d.rc.split(':'); rdOpen(k, +n) } else if (d.rb) { rdBook = rdBook === d.rb ? '' : d.rb; draw() } else if (d.rs) { Rd.see = Rd.see === d.rs ? null : d.rs; draw() } else if (d.rh) { S.rh = +d.rh; save(); draw() } else if (d.re) { Rd.en = Rd.en === +d.re ? null : +d.re; draw() } else if (d.ex) exGo(d.ex, d.leg == null ? undefined : +d.leg); else if (d.xs) { Ex.see = +d.xs; draw() } else if (d.xm) exMark(+d.xm); else if (d.pull) { const [k, n] = d.pull.split(':'); summon(k, +n) }
-  else if (meClick(d) || jyClick(d) || wcClick(d)) ; else if (d.a) { const X = cur(); X?.q?.opts?.[+d.a] != null ? answer(X.q.opts[+d.a]) : draw() }
+  else if (meClick(d) || jyClick(d) || tlClick(d) || wcClick(d)) ; else if (d.a) { const X = cur(); X?.q?.opts?.[+d.a] != null ? answer(X.q.opts[+d.a]) : draw() }
   else if (d.start) { S.words[d.start] = { box: 1, due: now() + GAP[1], t: now() }; S.partner = d.start; S.n++; S.giftDay = today(); sfx('catch'); burst(innerWidth / 2, innerHeight / 3, 50); note = `${W[d.start].g}, “${W[d.start].en}”, is yours. Go and find it some company.`; save(); draw() }
   else if (d.trail) { S.trail = d.trail; save(); draw() }
   else if (d.reg) { S.reg[S.trail] = +d.reg; save(); draw() }
