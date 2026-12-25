@@ -1,0 +1,22 @@
+{
+ "name": "Koinemon",
+ "short_name": "Koinemon",
+ "description": "Learn New Testament Greek by catching its words.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#120c17",
+ "theme_color": "#231a2c",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "touch.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
