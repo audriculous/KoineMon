@@ -12,3 +12,4 @@ In this repository, open Settings, then Pages. Under "Branch" choose `main` and 
 
 - Greek text: [Open Greek New Testament](https://github.com/eliranwong/OpenGNT) by Eliran Wong, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), with glosses from [STEPBible](https://www.stepbible.org). Spelling and capitals were adjusted, and 132 verses are left out. The Greek data inside `index.html` stays under CC BY-SA 4.0.
 - English passages: [Berean Standard Bible](https://berean.bible), public domain.
+- Greek letters: Literata, Noto Sans, Gentium Book Plus, GFS Neohellenic and Alegreya Sans, all under the [SIL Open Font License 1.1](https://openfontlicense.org). The full notices are inside `index.html`.
