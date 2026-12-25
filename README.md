@@ -1,6 +1,6 @@
 # Koinemon
 
-A pixel-art monster-catching game that teaches New Testament Greek. Catch words, learn their forms, fight bosses and read whole books passage by passage.
+A pixel-art monster-catching game that teaches New Testament Greek. Catch words, learn their forms, fight bosses and read whole books passage by passage. Conquer the New Testament one chapter at a time, take real sentences apart, hunt rare words, and climb an endless tower for the week's best score.
 
 It is plain HTML, CSS and JavaScript with nothing to install. Progress is saved in the player's own browser.
 
