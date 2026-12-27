@@ -533,6 +533,18 @@ nav i:not(.ni){top:-7px;left:auto;right:5px}
 .haul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;width:100%}.haul li{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:10px;text-align:left;align-items:center}.popin .haul .prize{width:36px;margin:0;grid-row:1/3}.haul b{line-height:1.1;align-self:end}.haul span{line-height:1.15;align-self:start;font-size:var(--f1)}.popin .loot{justify-content:center;margin:0}
 .chmore{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;padding:12px 0 6px;position:sticky;bottom:0;background:#2c2136;z-index:1;box-shadow:4px 0 0 #2c2136,-4px 0 0 #2c2136}.popin .chmore button{width:100%;max-width:none;padding-inline:6px;justify-content:center;text-align:center}.chmore .go:nth-child(odd){grid-column:1/-1}.popin:has(.haul) .chip{width:100%}
 .chbs{display:flex;gap:12px}.chbs button{flex:1;justify-content:center;text-align:center}
+
+/* the page is a fixed frame: header, a middle that scrolls, and the tabs. Nothing floats over a scrolling page */
+html{height:100%;overflow:hidden;overscroll-behavior:none;scrollbar-gutter:auto}
+body,body.busy{position:fixed;inset:0;min-height:0;padding:0;display:flex;flex-direction:column;overflow:hidden}
+header,nav{flex:none;position:relative}
+nav{left:auto;bottom:auto}
+#app{flex:1 1 0;min-height:0;min-width:0;overflow:hidden auto;overscroll-behavior:contain;padding-bottom:20px}
+.busy #app{padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+.busy:has(.foot.res) #app,.busy:has(.dock) #app{padding-bottom:calc(152px + env(safe-area-inset-bottom))}
+/* a word’s forms, one block for each tense */
+.fcf{table-layout:fixed;width:100%}.fcf th:nth-child(1){width:41%}.fcf th:nth-child(3){width:27%}.fcf td{padding:7px 8px 7px 0;overflow-wrap:anywhere}.fcf td:last-child{padding-right:0}.fc.fcf td.gk{font-size:min(var(--f2),calc(51vw/var(--n)));overflow-wrap:normal}html[data-ts="1"] .fcf{font-size:min(18px,4.4vw)}html[data-ts="2"] .fcf{font-size:min(20px,4.7vw)}
+.fcv .fch th{padding:14px 0 6px;color:var(--gold,#ffc24a);text-align:left}.fcv td.pale{opacity:.62}.fcv td:last-child{color:var(--sub)}.fcd,.fcn{margin:0}.fcn{color:var(--sub)}
 /* <reader> */
 .rdbooks>div{background:var(--soft)}.rdbooks>div>button{width:100%;background:none;box-shadow:none}.rdbooks>.open{grid-column:1/-1}.rdbooks>.won{box-shadow:inset 3px 0 0 #ffc24a}
 .chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px;padding:4px 14px 14px}.chgrid button{display:grid;gap:4px;justify-items:center;padding:8px 4px 6px;min-height:46px;background:#1a1220}.chgrid i{display:block;width:80%;height:4px;background:linear-gradient(90deg,#ffc24a var(--p),#0b070e var(--p))}.chgrid .done{background:#4a3a1c;color:#ffd98a}.chgrid .part{background:#33263f}
@@ -11347,6 +11359,8 @@ function barEase(was) { if (calm()) return; for (const e of document.querySelect
 // characters on the home screens answer a tap
 document.addEventListener('click', e => { const m = e.target.closest('[data-poke]'); if (!m || e.target.closest('button')) return; m.classList.remove('poke'); void m.offsetWidth; m.classList.add('poke'); setTimeout(() => m.classList.remove('poke'), 800); const r = m.getBoundingClientRect(); sfx('coin'); buzz(12); rise(r.left + r.width / 2, r.top + 14, m.dataset.poke) });
 </script><script>{
+/* the page itself never scrolls, only the middle does, so the bars at the top and bottom can't drift */
+const room = () => document.getElementById('app'), scrollTo = (x, y) => room().scrollTo(x, y), scrollBy = (x, y) => room().scrollBy(x, y), atY = () => room().scrollTop;
 const $ = s => document.querySelector(s), now = () => Date.now(), MIN = 6e4, DAY = 864e5;
 const W = Object.fromEntries(WORDS.map(w => [w.g, w])); for (const w of LEGENDS) { w.leg = 1; W[w.g] = w }
 for (const t of Object.values(TRAILS)) for (const r of t.regions) r.ids = r.w.split(' ');
@@ -11481,7 +11495,25 @@ const makeOpts = (k, w, f, c) => { const o = [], add = (x, d) => { if (o.length 
 // forms you miss come up more often
 const need = c => { const s = S.fc[c] || [0, 0]; return (1 + 2 * s[1]) / (1 + s[0] * .5) };
 function weak(a, more = () => 1) { const v = x => need(x.f[1]) * more(x); let n = Math.random() * a.reduce((t, x) => t + v(x), 0); for (const x of a) if ((n -= v(x)) <= 0) return x; return a.at(-1) }
-const formCard = k => { const w = W[k], w_ = w, fs = formsOf(k); return `<table class="fc"><thead><tr><th>Form</th><th>Says</th><th>Parsing</th></tr></thead><tbody><tr><td class="gk" lang="grc">${k}</td><td>${w.en}</td><td>Dictionary form</td></tr>${(fs.length ? fs : w_.forms).map(([f, c]) => `<tr><td class="gk" lang="grc">${mark(f, c)}</td><td>${sense(w, c)}</td><td>${label(c)}</td></tr>`).join('')}</tbody></table>` };
+/* a word’s forms, always in textbook order. A verb shows whole tenses: singular 1st, 2nd, 3rd, then plural 1st, 2nd, 3rd */
+const FORD = c => isCase(c) ? 'sp'.indexOf(c[1]) * 4 + 'ngda'.indexOf(c[0]) : 'sp'.indexOf(c.at(-1)) * 3 + +c.at(-2) - 1;
+const PERS = ['1st singular', '2nd singular', '3rd singular', '1st plural', '2nd plural', '3rd plural'];
+function verbSets(k) {
+  const fs = formsOf(k), a = fs.length ? fs : W[k].forms, left = new Set(a), out = [];
+  for (const x of (TABLE[k]?.t || '').split(';').filter(x => x.includes(':'))) {
+    const [t, b] = x.split(':'); if (b === '=') continue; const c0 = TCODE[t] || t, hit = [];
+    const r = b.split(' ').map((y, i) => { const c = c0 + (i % 3 + 1) + 'sp'[+(i > 2)], m = a.find(f => f[1] === c && cellIs(y, f[0])); if (m) { hit.push(m); for (const f of a) if (f[1] === c && cellIs(y, f[0])) left.delete(f) } return { f: m ? m[0] : y.replace('*', '').split('~')[0].replace('_', ' ').replace('(ν)', 'ν'), c, un: !m && y[0] === '*' } }).filter(x => x.f !== '–');
+    if (hit.length) out.push({ n: TNAME[t], r });
+  }
+  const g = {}; for (const [f, c] of left) (g[c.slice(0, -2)] ??= []).push({ f, c }); for (const t in g) out.push({ n: t[1] === 'm' && t !== 'Pm' && t !== 'Rm' && t !== 'Im' ? `${TEN[t[0]]} middle/passive` : TNAME[t], r: g[t].sort((x, y) => FORD(x.c) - FORD(y.c)) });
+  return out;
+}
+const fcLen = a => Math.max(6, ...a.map(x => bare(x).length)); // the longest form decides the size, so none runs off the edge
+const formCard = k => {
+  const w = W[k], td = x => `<td class="gk ${x.un ? 'pale' : ''}" lang="grc">${mark(x.f, x.c)}</td><td>${sense(w, x.c)}</td>`;
+  if (w.t === 'v') { const g = verbSets(k); return `<p class="fcd">Dictionary form: ${G(k)}, <b>${w.en}</b></p><table class="fc fcf fcv" style="--n:${fcLen(g.flatMap(x => x.r.map(y => y.f)))}"><thead><tr><th>Form</th><th>Says</th><th>Person</th></tr></thead>${g.map(x => `<tbody><tr class="fch"><th colspan="3" scope="rowgroup">${x.n}</th></tr>${x.r.map(y => `<tr>${td(y)}<td>${PERS[FORD(y.c)]}</td></tr>`).join('')}</tbody>`).join('')}</table>${g.some(x => x.r.some(y => y.un)) ? '<p class="fcn">Paler: not in the New Testament text here, so it follows the usual pattern.</p>' : ''}` }
+  const fs = formsOf(k); return `<table class="fc fcf" style="--n:${fcLen([k, ...(fs.length ? fs : w.forms).map(x => x[0])])}"><thead><tr><th>Form</th><th>Says</th><th>Parsing</th></tr></thead><tbody><tr><td class="gk" lang="grc">${k}</td><td>${w.en}</td><td>Dictionary form</td></tr>${[...(fs.length ? fs : w.forms)].sort((x, y) => FORD(x[1]) - FORD(y[1])).map(([f, c]) => `<tr>${td({ f, c })}<td>${label(c)}</td></tr>`).join('')}</tbody></table>`;
+};
 /* whole paradigms, shown after a miss and in the codex */
 const TNAME = { P: 'Present active', Pm: 'Present middle/passive', I: 'Imperfect active', Im: 'Imperfect middle/passive', F: 'Future active', Fm: 'Future middle', Fp: 'Future passive', A: 'Aorist active', Ar: '2nd aorist active', Am: 'Aorist middle', Ap: 'Aorist passive', R: 'Perfect active', Rm: 'Perfect middle/passive', L: 'Pluperfect active' }, TCODE = { Fp: 'Fm', Ar: 'A', Ap: 'Am' };
 const nf = s => { let n = 0; return s.normalize('NFD').replace(/\u0300/g, '\u0301').replace(/[\u0301\u0342]/g, c => n++ ? '' : c).normalize('NFC').toLowerCase().replace(/[^\u0370-\u03ff\u1f00-\u1fff]/g, '') };
@@ -14911,7 +14943,7 @@ const muteUi = () => { if (tab === 'ink' && !typing()) draw(); soundUi() };
 /* the button you tapped stays under your finger, even if something above it grew or shrank */
 let tapAt = null;
 const tapTwin = b => { const a = b.getAttributeNames().filter(n => n.startsWith('data-')).map(n => `[${n}="${CSS.escape(b.getAttribute(n))}"]`).join(''); return a ? [...document.querySelectorAll('#app button' + a)] : [] };
-document.addEventListener('click', e => { const b = e.target.closest?.('#app button'); tapAt = b && !busy() ? { b, i: tapTwin(b).indexOf(b), top: b.getBoundingClientRect().top, y: scrollY, at: shown } : null }, true);
+document.addEventListener('click', e => { const b = e.target.closest?.('#app button'); tapAt = b && !busy() ? { b, i: tapTwin(b).indexOf(b), top: b.getBoundingClientRect().top, y: atY(), at: shown } : null }, true);
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b && e.target.closest('.busy .foot.res') && !e.target.closest('.gk,a,summary') && !getSelection().toString()) return $('.foot.res .go')?.click(); if (!b) { const w = !S.mute && e.target.closest('.gk'); if (w && !w.closest('.stage')) say(w.textContent, S.vo) } if (!b || b.disabled) return; const d = b.dataset; if (guClick(d)) return;
   if (d.pop) { nextPop(); if (d.call) return callGo(); if (d.meet) { tab = 'fort'; S.ft = 'hero'; R = Z = null; hSee = d.meet; draw(); $('.hcard')?.scrollIntoView({ block: 'center' }); return } draw() }
@@ -14963,7 +14995,10 @@ document.addEventListener('click', e => {
   else if (d.chopen) chest(+d.chopen);
   else if (d.do) { DO[d.do](); if (['lure', 'scroll', 'jar', 'bind'].includes(d.do)) { save(); draw() } }
 });
-document.addEventListener('click', () => { const h = tapAt; tapAt = null; if (!h || h.b.isConnected && h.b.getBoundingClientRect().top === h.top || h.at !== shown || scrollY !== h.y || busy()) return; const b = h.b.isConnected ? h.b : tapTwin(h.b)[h.i], d = b ? b.getBoundingClientRect().top - h.top : 0; if (Math.abs(d) > 1) scrollBy(0, d) });
+document.addEventListener('click', () => { const h = tapAt; tapAt = null; if (!h || h.b.isConnected && h.b.getBoundingClientRect().top === h.top || h.at !== shown || atY() !== h.y || busy()) return; const b = h.b.isConnected ? h.b : tapTwin(h.b)[h.i], d = b ? b.getBoundingClientRect().top - h.top : 0; if (Math.abs(d) > 1) scrollBy(0, d) });
+room().addEventListener('scroll', e => { if (e.target.scrollLeft) e.target.scrollLeft = 0 }, { passive: true });
+/* an iPhone can leave the whole page pushed up after its keyboard closes */
+document.addEventListener('focusout', () => setTimeout(() => { if (!/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)) window.scrollTo(0, 0) }, 60));
 document.addEventListener('submit', e => { e.preventDefault(); if (e.target.id === 'nform') { S.me.n = tidyName($('#nm').value); $('#nm').blur(); save(); draw(); toast(`Hello, ${myName()}.`) } });
 document.addEventListener('input', e => { if (e.target.id === 'q') { q = e.target.value; $('#dex').innerHTML = codexView() } if (e.target.id === 'iq') { iq = e.target.value; iSel = ''; $('#dex').innerHTML = itemsView() } if (e.target.id === 'tdraft') Tr.text = e.target.value; if (e.target.id === 'pdraft' && Pg) Pg.text = e.target.value; if (e.target.id === 'draft') { S.drafts[Vb.ref] = e.target.value.slice(0, 2000); save() } });
 document.addEventListener('change', e => { if (e.target.id === 'filt') { filt = e.target.value; $('#dex').innerHTML = codexView() } const v_ = e.target.value; if (/^i[DFR]$/.test(e.target.id)) { if (e.target.id === 'iD') iD = v_; else if (e.target.id === 'iF') iF = v_; else iR = v_; iSel = ''; $('#dex').innerHTML = itemsView() } if (e.target.id === 'aim') { S.aim = e.target.value; save(); draw(); $('#aim')?.focus({ preventScroll: true }) } if (e.target.id === 'cpf') cpF = e.target.value; if (e.target.id === 'bagf') { bagF = e.target.value; draw(); $('#bagf')?.focus() } });
